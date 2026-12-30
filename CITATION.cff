@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use EEG Studio, please cite it with this file."
+type: software
+title: "EEG Studio"
+abstract: "A local EEG and brain-computer interface lab for a six-channel board: guided experiments, checked recordings, versioned reports and independently tested personal models."
+version: 0.1.0
+license: GPL-3.0-only
+repository-code: "https://github.com/nagornyydmytro/eeg-studio"
+date-released: 2026-12-30
+authors:
+  - name: "EEG Studio contributors"
+keywords:
+  - EEG
+  - brain-computer interface
+  - neurofeedback
+  - open hardware

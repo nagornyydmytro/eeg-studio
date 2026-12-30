@@ -1,0 +1,24 @@
+{
+ "entries": {
+  "Главная": "Home", "Участник": "Participant", "глаза закрыты": "eyes closed", "Пульс": "Heart rate", "ЭЭГ": "EEG",
+  "{0} из {1}": "{0} of {1}", "Готово фраз: {0}, не озвучено: {1}": "Phrases ready: {0}, not voiced: {1}",
+  "{0} запись": "{0} {0|recording|recordings}", "{0} записи": "{0} {0|recording|recordings}", "{0} записей": "{0} {0|recording|recordings}",
+  "Участник: {0}": "Participant: {0}", "Верно {0} из {1}, p {2}": "Correct {0} of {1}, p {2}", "{0}Поэтому разницы нет. {1}Это нормально": "{0}So there is no difference. {1}This is normal",
+  "Прижмите электрод {0} к коже": "Press electrode {0} against the skin", "Затылок, центр (Oz)": "Back of the head, center (Oz)", "меньше 1": "less than 1",
+  "Подробности в отчёте": "Details are in the report", "{0} мин": "{0} min", "Света": "Light", "разрывов: {0}": "gaps: {0}", "сигнал хороший": "good signal", "по {0} парам": "across {0} pairs",
+  "{0} над {1}": "{0} over {1}", "Альфа": "Alpha", "затылком": "the back of the head", "{0} Гц": "{0} Hz", "Это {0}. Дальше тихо": "This is {0}. Then silence", "Первое. Второе": "One. Two", "Пригодны: {0} {1}, {2} {3}": "Usable: {0} {1}, {2} {3}", "правая рука": "right hand", "левая рука": "left hand", "Циклов: {0}. Меньше нельзя.{1}": "Cycles: {0}. Fewer is impossible.{1}"
+ },
+ "protect": ["Света", "Иван Петров"],
+ "cases": [
+  ["Главная", "Home"], ["главная", "home"], ["  Главная \n", "  Home \n"], ["Главная…", "Home…"], ["EEG 5 Hz", "EEG 5 Hz"], ["12,5", "12.5"], ["1,2,3", "1,2,3"], ["", ""],
+  ["1 запись", "1 recording"], ["2 записи", "2 recordings"], ["21 запись", "21 recordings"], ["11 записей", "11 recordings"],
+  ["Участник: Иван Петров", "Participant: Иван Петров"], ["Участник: Света", "Participant: Света"], ["Света", "Света"],
+  ["Верно 7 из 10, p 0,125.", "Correct 7 of 10, p 0.125."], ["Верно 7 из 10, p меньше 1", "Correct 7 of 10, p less than 1"],
+  ["Поэтому разницы нет. Это нормально.", "So there is no difference. This is normal."], ["Главная. Подробности в отчёте. 5 мин.", "Home. Details are in the report. 5 min."],
+  ["Пульс · глаза закрыты", "Heart rate · eyes closed"], ["Пульс (глаза закрыты)", "Heart rate (eyes closed)"], ["«Пульс»", "“Heart rate”"], ["Альфа над затылком", "Alpha over the back of the head"],
+  ["Прижмите электрод Oz к коже", "Press electrode Oz against the skin"], ["Прижмите\n   электрод Oz к коже.", "Press electrode Oz against the skin."],
+  ["10,5 Гц", "10.5 Hz"], ["разрывов: 3, сигнал хороший", "gaps: 3, good signal"], ["Пульс\nГлавная", "Heart rate\nHome"], ["неизвестное слово", "неизвестное слово"], ["Пульс неизвестно", "Heart rate неизвестно"],
+  ["Затылок, центр (Oz)", "Back of the head, center (Oz)"], ["ЭЭГ; Пульс", "EEG; Heart rate"], ["Главная. Первое. Второе. Это Пульс. Дальше тихо. Подробности в отчёте.", "Home. One. Two. This is Heart rate. Then silence. Details are in the report."], ["Пригодны: правая рука 20, левая рука 19.", "Usable: right hand 20, left hand 19."], ["Циклов: 3. Меньше нельзя.", "Cycles: 3. Fewer is impossible."], ["Циклов: 3. Меньше нельзя. Главная.", "Cycles: 3. Fewer is impossible. Home."], ["по 3 парам", "across 3 pairs"]
+ ],
+ "missing": ["неизвестное слово", "Пульс неизвестно"]
+}

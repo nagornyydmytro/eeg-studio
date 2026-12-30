@@ -1,0 +1,80 @@
+name: Release draft
+
+# Builds the Windows installer, checks it, and creates a DRAFT release. Publishing stays a manual decision.
+# Manual only while the repository is private. Once it is public, a tag trigger may be added:  push: {tags: ["v*"]}
+on:
+  workflow_dispatch:
+    inputs:
+      draft:
+        description: Create a draft release (otherwise only build and check)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+env:
+  PYTHONUTF8: "1"
+  INNO_URL: https://github.com/jrsoftware/issrc/releases/download/is-7_1_1/innosetup-7.1.1-x64.exe
+  INNO_SHA256: 8a5a6711c3766a6e5fb74f280ba0e3551e719ce94538d901fdbd1f8f9920b3f0
+
+jobs:
+  installer:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: "python -m pip install --only-binary=:all: -r requirements-lock.txt"
+      - name: Inno Setup, portable copy with a fixed checksum
+        shell: pwsh
+        run: |
+          Invoke-WebRequest $env:INNO_URL -OutFile "$env:RUNNER_TEMP\inno.exe"
+          if ((Get-FileHash "$env:RUNNER_TEMP\inno.exe").Hash -ne $env:INNO_SHA256) { throw "Inno Setup checksum differs" }
+          Start-Process "$env:RUNNER_TEMP\inno.exe" -Wait -ArgumentList "/PORTABLE=1","/VERYSILENT","/SUPPRESSMSGBOXES","/CURRENTUSER","/DIR=$env:RUNNER_TEMP\inno"
+      - name: Build
+        shell: pwsh
+        run: |
+          python scripts/build_release.py --out "$env:RUNNER_TEMP\release" --iscc "$env:RUNNER_TEMP\inno\ISCC.exe"
+          if ($LASTEXITCODE) { exit 1 }
+          python scripts/build_release.py --out "$env:RUNNER_TEMP\next" --iscc "$env:RUNNER_TEMP\inno\ISCC.exe" --version 99.0.0
+          if ($LASTEXITCODE) { exit 1 }
+      - name: Install, update, go back, remove
+        shell: pwsh
+        run: |
+          $a = Get-Item "$env:RUNNER_TEMP\release\EEG-Studio-*-Setup.exe"; $b = Get-Item "$env:RUNNER_TEMP\next\EEG-Studio-*-Setup.exe"
+          python scripts/e2e_installer.py "$env:RUNNER_TEMP\check" --setups $a.FullName $b.FullName
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: installer
+          retention-days: 3
+          path: |
+            ${{ runner.temp }}/release/*.exe
+            ${{ runner.temp }}/release/SHA256SUMS.txt
+            ${{ runner.temp }}/release/manifest.json
+
+  draft:
+    if: inputs.draft
+    needs: installer
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: read # to download the built installer
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: gh run download "$GITHUB_RUN_ID" --name installer --dir out
+      - name: Draft release
+        run: |
+          version=$(jq -r .version out/manifest.json); sum=$(jq -r .sha256 out/manifest.json)
+          sed -e "s/{version}/$version/g" -e "s/{sha256}/$sum/g" -e "s/{commit}/$GITHUB_SHA/g" .github/RELEASE_TEMPLATE.md > notes.md
+          gh release create "v$version" out/*.exe out/SHA256SUMS.txt --draft --prerelease --target "$GITHUB_SHA" --title "EEG Studio $version" --notes-file notes.md

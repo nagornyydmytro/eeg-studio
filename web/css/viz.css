@@ -1,0 +1,173 @@
+/* Исследователь и живые осциллограммы. Цвета — токены app.css; здесь только пара «слабее / сильнее» для ERD/ERS (проверена на дальтонизм) */
+:root { --dv-neg: #3987e5; --dv-mid: #22262b; --dv-pos: #e66767; --vz-tx3: #7d858f; }
+[data-theme="light"] { --dv-neg: #2a78d6; --dv-mid: #f0efec; --dv-pos: #e34948; --vz-tx3: #6b727b; }
+.ex-body, .rv-viz { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: .7rem; }
+.rv-viz { padding: .2rem 1rem 1rem; }
+#exPick { max-width: 34rem; }
+.vz-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .8rem; flex: none; }
+.vz-bar .ch-toggles { flex-wrap: wrap; }
+.vz-bar .btn.sm { padding: .34rem .8rem; }
+.vz-bar .btn.sm .ic { width: 1rem; height: 1rem; }
+.vz-fill { flex: 1; }
+.vz-grid { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: .8rem; }
+.vz-grid.one { grid-template-columns: minmax(0, 1fr); }
+.vz-grid.one .vz-side { display: none; }
+.vz-time { display: flex; flex-direction: column; gap: .5rem; min-height: 0; overflow: auto; }
+.vz-side { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 25rem), 1fr)); gap: .6rem; align-content: start; overflow: auto; min-height: 0; }
+.vz-p { overflow: visible; }
+.vz-p .panel-t { align-items: center; gap: .6rem; padding: .5rem .8rem .3rem; min-height: 2.1rem; }
+.vz-p .panel-t > span:first-child { white-space: nowrap; }
+.vz-sub { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: .74rem; color: var(--vz-tx3); }
+.vz-side .panel-t { flex-wrap: wrap; row-gap: .15rem; }
+.vz-side .vz-sub { flex: 1 0 100%; order: 3; white-space: normal; }
+.vz-side .vz-ctl { margin-left: auto; }
+.vz-ctl { display: flex; align-items: center; gap: .5rem; }
+.vz-ctl select { padding: .15rem .4rem; font-size: .74rem; max-width: 11rem; }
+.vz-ctl .lnk { font-size: .74rem; color: var(--tx2); cursor: pointer; }
+.seg.sm button { padding: .15rem .55rem; font-size: .74rem; }
+.vz-cv { position: relative; flex: 1 1 auto; min-height: 0; outline-offset: -2px; touch-action: pan-y; }
+.vz-cv:focus-visible, .scope-panel canvas:focus-visible, .spec-panel canvas:focus-visible { outline: 2px solid var(--tx2); }
+.panel .vz-cv canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.vz-cv canvas.ov { pointer-events: none; }
+.vz-time .vz-cv { cursor: grab; }
+.vz-time .vz-cv.drag { cursor: grabbing; }
+.vz-note { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 1rem; color: var(--vz-tx3); font-size: .84rem; pointer-events: none; }
+.vz-note[hidden] { display: none; }
+.vz-lg { padding: .15rem .9rem .6rem; font-size: .74rem; gap: .2rem .9rem; }
+.vz-lg[hidden] { display: none; }
+.vz-lg i { height: .28rem; vertical-align: 3px; }
+.vz-time .vz-p.s-s { flex: 1 0 7rem; } .vz-time .vz-p.s-m { flex: 2 0 10.5rem; } .vz-time .vz-p.s-l { flex: 5 0 20rem; }
+.vz-side .vz-p.s-s { height: 15rem; } .vz-side .vz-p.s-m { height: 20rem; } .vz-side .vz-p.s-l { height: 28rem; }
+.vz-time .vz-p.fix { flex: none; border: 0; border-radius: 8px; }
+.vz-time .vz-over { height: 2.6rem; } .vz-time .vz-axis { height: 1.5rem; background: none; position: sticky; bottom: 0; z-index: 2; background: var(--bg); order: 1; }
+.rv-viz .vz-axis { background: var(--s1); }
+.vz-tip { position: fixed; z-index: 80; pointer-events: none; background: var(--s1); border: 1px solid var(--line-2); border-radius: 9px; box-shadow: var(--shadow); padding: .4rem .65rem; font-size: .78rem; line-height: 1.45; color: var(--tx2); max-width: 24rem; }
+.vz-tip b { color: var(--tx); font-weight: 600; }
+.vz-tip[hidden] { display: none; }
+.pop.vz-menu { position: fixed; grid-template-columns: 1fr; max-width: none; width: 25rem; max-height: 76vh; overflow: auto; gap: .1rem; padding: .7rem .8rem; }
+.vz-menu > b { font-size: .74rem; color: var(--tx3); font-weight: 500; margin: .4rem .2rem .1rem; }
+.vz-mi { display: flex; align-items: center; gap: .35rem; }
+.vz-mi .check { flex: 1; padding: .3rem .3rem; }
+.vz-mi select { font-size: .74rem; padding: .15rem .35rem; }
+.vz-menu .vz-mi button:not(.btn) { width: 1.7rem; height: 1.7rem; padding: 0; display: grid; place-items: center; }
+.vz-mi .ic { width: .9rem; height: .9rem; }
+.scope-panel canvas, .spec-panel canvas { touch-action: pan-y; }
+#toLive { position: absolute; right: 4.6rem; bottom: 1.9rem; }
+.head-panel .panel-t { align-items: center; gap: .6rem; }
+#headHint { margin-left: auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.head-panel .panel-t > span:first-child { white-space: nowrap; }
+#headMode { padding: .15rem .4rem; font-size: .74rem; }
+@media (max-width: 1500px) { .vz-grid { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); } }
+@media (max-width: 900px) { .vz-grid, .rec-grid { grid-template-columns: minmax(0, 1fr); overflow: auto; } .vz-time, .vz-side { overflow: visible; } }
+#toLive[hidden] { display: none; }
+.vz-two { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: .8rem; }
+.cm-viz { display: grid; gap: .7rem; flex: none; }
+.panel canvas.ppl { flex: none; width: 100%; display: block; }
+@media (max-width: 1100px) { .vz-two { grid-template-columns: minmax(0, 1fr); } }
+/* рисунки методов (figures) и таблица показателей (stats) */
+.fg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 30rem), 1fr)); gap: .9rem; }
+.fg-grid:empty { display: none; }
+.fg-st { grid-column: 1 / -1; }
+.fg .panel-t { align-items: center; gap: .6rem; min-height: 2.1rem; }
+.fg .panel-t > span:first-child { font-weight: 500; }
+.fg .vz-cv { flex: none; height: clamp(15rem, 27vh, 27rem); }
+.fg .vz-cv.zoomed { cursor: grab; }
+.fg-line .vz-cv, .fg-heatmap .vz-cv { cursor: crosshair; }
+.fg-lg { align-items: center; padding-bottom: .8rem; }
+.fg-lg svg { vertical-align: 1px; margin-right: .35rem; }
+.fg-lg i { height: .55rem; vertical-align: -1px; }
+.fg-g { display: inline-flex; flex-wrap: wrap; gap: .3rem; }
+.fg-b { background: none; border: 1px solid var(--line); border-radius: 8px; padding: .2rem .55rem; color: var(--tx); font-size: .76rem; cursor: pointer; }
+.fg-b:hover { border-color: var(--line-2); }
+.fg-b[aria-pressed="false"] { color: var(--vz-tx3); border-style: dashed; }
+.fg-b[aria-pressed="false"] svg, .fg-b[aria-pressed="false"] i { opacity: .3; }
+.fg-st td small { display: block; color: var(--vz-tx3); font-size: .74rem; font-weight: 400; }
+.fg-st th.n, .fg-st td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fg-ci { width: 7.5rem; height: 1.15rem; display: block; }
+.fg-ci path { stroke: var(--c4); stroke-width: 2; fill: none; stroke-linecap: round; } .fg-ci path.z { stroke: var(--line-2); stroke-width: 1.5; } .fg-ci circle { fill: var(--c4); stroke: var(--s1); stroke-width: 1.5; }
+.sw { display: inline-block; width: .6rem; height: .6rem; border-radius: 3px; margin-right: .35rem; }
+/* объёмная голова */
+.h3 { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; }
+.panel .h3 canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; touch-action: none; outline-offset: -2px; }
+.h3 canvas.drag { cursor: grabbing; } .h3 canvas:focus-visible { outline: 2px solid var(--tx2); }
+.h3-v { position: absolute; bottom: .6rem; background: var(--s1); }
+.vz-cv.solid > canvas { visibility: hidden; }
+.fig-h { position: relative; flex: 1; min-width: 0; align-self: stretch; display: flex; justify-content: center; align-items: center; }
+.fig-h .fig-3 { position: absolute; top: 0; right: 0; z-index: 1; font-size: .78rem; color: var(--tx2); }
+.fig-h.solid > svg { visibility: hidden; }
+#head { position: relative; } #head:has(.h3) { height: 21rem; } #head .h3-v { transform: scale(.9); }
+/* карточка участника */
+.pc .panel-t { align-items: center; }
+.pc-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); border-top: 1px solid var(--line); }
+.pc-c, .pc-m { padding: .9rem 1.1rem 1rem; min-width: 0; text-align: left; background: none; border: 0; color: var(--tx); font: inherit; display: flex; flex-direction: column; }
+.pc-row > * + * { border-left: 1px solid var(--line); }
+.pc b { font-size: 1.7rem; font-weight: 600; letter-spacing: -.02em; line-height: 1.25; }
+.pc small { font-size: .85rem; font-weight: 500; color: var(--tx2); margin-left: .3rem; letter-spacing: 0; }
+.pc-c span, .pc-m span { font-size: .8rem; color: var(--tx2); }
+.pc em { font-style: normal; font-size: .74rem; color: var(--vz-tx3); }
+.pc-ms { grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
+.pc-m { cursor: pointer; gap: .2rem; } .pc-m:disabled { cursor: default; } .pc-m:not(:disabled):hover { background: var(--s2); }
+.pc-m span { flex: 1; }
+.pc-sp { width: 100%; max-width: 13rem; height: 2.6rem; display: block; } .pc-sp path { fill: none; stroke: var(--c4); stroke-width: 1.8; stroke-linejoin: round; vector-effect: non-scaling-stroke; } .pc-sp circle { fill: var(--c4); }
+@media (max-width: 700px) { .pc-row > * + * { border-left: 0; border-top: 1px solid var(--line); } }
+
+/* ---------- демонстрация ---------- */
+.demo-bar { height: 2.1rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0 1.2rem; font-size: .8rem; color: var(--fair); background: color-mix(in srgb, var(--fair) 9%, var(--s1)); border-bottom: 1px solid color-mix(in srgb, var(--fair) 30%, var(--line)); }
+.demo-acts { display: flex; gap: 1.1rem; }
+body.demo .app, body.demo .main { height: calc(100vh - 2.1rem); }
+body.demo .tag.sim, body.demo #exSim, body.demo #imSynth, body.demo .ann-sim, body.demo #ppNew, body.demo #wzNew { display: none; }
+.demo-txt { margin: .7rem 0 1rem; color: var(--tx2); font-size: .88rem; line-height: 1.55; }
+.demo-pr .track { height: .4rem; border-radius: 99px; background: var(--s3); overflow: hidden; }
+.demo-pr .track i { display: block; width: 0; height: 100%; border-radius: 99px; background: var(--c0); transition: width .5s; }
+.demo-pr > .mut { display: flex; justify-content: space-between; gap: 1rem; margin: .55rem 0 1.1rem; }
+.demo-pr b { font-weight: 500; font-variant-numeric: tabular-nums; }
+.demo-h { margin: .3rem 0 0; font-size: 1.35rem; font-weight: 600; letter-spacing: -.015em; }
+.demo-tour { flex: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: minmax(13rem, 1fr); gap: .9rem; padding: .2rem 0 .4rem; }
+.demo-lamp { position: absolute; inset: .7rem 0 0; display: grid; place-items: center; }
+.demo-lamp .lamp { position: static; width: auto; height: 100%; }
+@media (max-width: 1100px) { .demo-tour { grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); } }
+#langBtn { font-size: .78rem; font-weight: 600; letter-spacing: .02em; }
+@media (max-height: 820px) { .rail { padding: .7rem .5rem; gap: .15rem; } .rail .logo { margin-bottom: .5rem; } .rail > .nav { padding: .5rem .2rem; } .rail-end { gap: .35rem; } .rail-end .icon-btn { height: 2rem; } }
+@media (max-width: 640px) { .demo-bar { height: auto; flex-wrap: wrap; padding: .4rem .8rem; } }
+
+/* ---------- раскрываемые подробности, «О студии» ---------- */
+.more > summary { cursor: pointer; color: var(--tx2); font-size: .82rem; padding: .3rem 0; }
+.more > summary:hover { color: var(--tx); }
+.ab-note { margin: 0; padding: .2rem 1.1rem .7rem; color: var(--tx2); font-size: .88rem; line-height: 1.5; }
+.ab-lic { padding: .2rem 1.1rem .9rem; }
+.ab-lic div { display: grid; grid-template-columns: 9rem 1fr; gap: .8rem; padding: .4rem 0; border-top: 1px solid var(--line); font-size: .78rem; line-height: 1.5; }
+.ab-lic span { color: var(--tx2); overflow-wrap: anywhere; }
+
+/* ---------- меню действий, поиск, что нужно для опыта ---------- */
+.mnu { position: relative; }
+.mnu > summary { list-style: none; cursor: pointer; }
+.mnu > summary::-webkit-details-marker { display: none; }
+.mnu-b { position: absolute; z-index: 12; top: calc(100% + .35rem); left: 0; min-width: 15rem; padding: .4rem; display: grid; background: var(--s1); border: 1px solid var(--line-2); border-radius: 14px; box-shadow: var(--shadow); }
+.mnu-b button { background: none; border: 0; text-align: left; padding: .55rem .7rem; border-radius: 9px; color: var(--tx2); font-size: .84rem; }
+.mnu-b button:hover, .mnu-b button:focus-visible { background: var(--s2); color: var(--tx); }
+.mnu-b hr { width: 100%; border: 0; border-top: 1px solid var(--line); margin: .3rem 0; }
+.rv-head .mnu-b { left: auto; right: 0; min-width: 11rem; }
+.find { width: 15rem; padding: .5rem .8rem; border-radius: 10px; border: 1px solid var(--line); background: var(--s1); color: var(--tx); font-size: .84rem; }
+.find:focus { border-color: var(--line-2); outline: none; }
+.tile .need { display: flex; flex-wrap: wrap; gap: .15rem .9rem; margin-top: .25rem; color: var(--tx2); font-size: .74rem; }
+@media (max-width: 1500px) { #resView .kpis { grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: .7rem; } #resView .kpi { padding: .75rem .9rem; } #resView .kpi b { font-size: 1.6rem; } }
+.tile-grid { grid-auto-rows: max-content; }
+.tile .meta { flex: none; }
+#expGrid .art .fig { position: absolute; inset: .8rem 0 0; width: 100%; height: calc(100% - .8rem); max-height: none; }
+#expGrid .art .fig text, #expGrid .art .fig + .fig { display: none; }
+#expGrid .art { min-height: 8.5rem; }
+#ppHist tr:has([data-r]) { cursor: pointer; }
+#ppHist tr:has([data-r]):hover td { background: var(--s2); }
+@media (max-width: 1500px) { #expTabs .tab { padding: .4rem .5rem; font-size: .8rem; } #expTabs { gap: 0; } .hm-goals .art { min-height: 6.5rem; } }
+@media (max-height: 820px) { .hm-top { flex-basis: 15rem; } }
+
+/* ---------- живые пульс, мышца, глаза: на месте «Диапазонов» ---------- */
+#bodyLive { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(8.5rem, 1fr) 1.5fr; gap: .9rem; padding: .2rem .2rem 0 .9rem; }
+#bodyLive .empty { grid-column: 1 / -1; }
+.bl-n { display: flex; flex-direction: column; justify-content: center; gap: .3rem; min-width: 0; }
+.bl-n b { font-size: 2.1rem; font-weight: 600; letter-spacing: -.02em; line-height: 1; font-variant-numeric: tabular-nums; }
+.bl-n div span { margin-left: .35rem; color: var(--tx2); font-size: .8rem; }
+.bl-n p { margin: 0; display: grid; gap: .1rem; color: var(--tx3); font-size: .72rem; }
+.bl-c { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+.bl-c .mut { font-size: .7rem; }
+.bl-c canvas { flex: 1; min-height: 0; width: 100%; }

@@ -1,0 +1,18 @@
+{
+ "eeg_studio/i18n.py": [
+  {"match": "\\\\u00a0|\\(\\?|^\\[|\\]\\+", "why": "regular expressions of the matcher"}
+ ],
+ "eeg_studio/ml/decoders.py": [
+  {"match": "^[её]$", "why": "letter normalisation inside the text prior"}
+ ],
+ "eeg_studio/typing_modes.py": [
+  {"match": "^(вода солнце|вода сонце) ", "why": "vocabulary of the Russian and Ukrainian typing studies: study material, not interface"},
+  {"match": "^(Утром над рекой|Мы долго шли|Книга леж|Ветер принёс|Он открыл дверь|Зимой город|В саду цвели|Часы показывали|Зранку над|Ми довго|Вітер приніс|Він відчинив|Взимку місто|У саду цвіли|Годинник показував)", "why": "sentences of the Russian and Ukrainian typing studies"},
+  {"match": "^(аоенст|абвг)", "why": "alphabets of the typing studies"}
+ ],
+ "eeg_studio/voice.py": [
+  {"match": "^(Складывайте 7 к|начиная с 0|НЕ нужно|/ расслабьтесь|семнадцать на шесть|Прибавляйте семь к|начиная с нуля|не нужно|затем расслабьтесь)$", "why": "how Russian signs are read aloud by the Russian voice"},
+  {"match": "^(По каждой подсказке моргните|Если подсказка просит почувствовать|Мысленно произнесите слово, не двигая|Подсказка покажет (треугольник\\. Если написано|круг\\. Представляйте его, пока крестик яркий)|Если написано «смотрите»)", "why": "spoken variants for the Russian voice; the English voice has its own in SPEECH_EN"},
+  {"match": "\\+[а-я]", "why": "stress marks for the Russian voice"}
+ ]
+}

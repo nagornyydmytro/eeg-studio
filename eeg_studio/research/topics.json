@@ -1,0 +1,2461 @@
+[
+ {
+  "id": "depression",
+  "title": {
+   "ru": "Депрессия",
+   "en": "Depression"
+  },
+  "measures": [
+   {
+    "id": "faa",
+    "name": {
+     "ru": "асимметрия лобной альфы F3/F4",
+     "en": "frontal alpha asymmetry F3/F4"
+    }
+   },
+   {
+    "id": "rewp",
+    "name": {
+     "ru": "позитивность награды (RewP, FRN)",
+     "en": "reward positivity (RewP, FRN)"
+    }
+   },
+   {
+    "id": "p300",
+    "name": {
+     "ru": "P300",
+     "en": "P300"
+    }
+   },
+   {
+    "id": "mmn",
+    "name": {
+     "ru": "негативность рассогласования (MMN)",
+     "en": "mismatch negativity (MMN)"
+    }
+   },
+   {
+    "id": null,
+    "name": {
+     "ru": "поздний позитивный потенциал (LPP)",
+     "en": "late positive potential (LPP)"
+    }
+   },
+   {
+    "id": "wpli",
+    "name": {
+     "ru": "фазовая связность wPLI",
+     "en": "wPLI phase connectivity"
+    }
+   },
+   {
+    "id": "lzc",
+    "name": {
+     "ru": "сложность Лемпеля — Зива",
+     "en": "Lempel-Ziv complexity"
+    }
+   }
+  ],
+  "measure_ids": [
+   "faa",
+   "rewp",
+   "p300",
+   "mmn",
+   "wpli",
+   "lzc"
+  ],
+  "findings": [
+   {
+    "ru": "P300 в среднем немного меньше и позже: r = −0,15 для амплитуды и r = 0,15 для латентности, 127 исследований, 12 722 человека, с поправкой на публикационное смещение.",
+    "en": "P300 is slightly smaller and later on average: r = -0.15 for amplitude and r = 0.15 for latency, 127 studies, 12,722 people, after correction for publication bias.",
+    "refs": [
+     "santopetro2025"
+    ]
+   },
+   {
+    "ru": "Ответ на награду (FRN) в 12 исследованиях ЭЭГ снижен, сильнее у людей младше 18 лет.",
+    "en": "The reward response (FRN) was reduced across 12 EEG studies, more so under age 18.",
+    "refs": [
+     "keren2018"
+    ]
+   },
+   {
+    "ru": "MMN на изменение длительности звука отличается (g = 1,27; 339 человек с депрессией и 343 без неё), на изменение частоты нет; с тяжестью симптомов не связана.",
+    "en": "MMN to duration deviants differed (g = 1.27; 339 people with depression and 343 without), MMN to frequency deviants did not; no correlation with symptom severity.",
+    "refs": [
+     "tseng2021"
+    ]
+   },
+   {
+    "ru": "LPP на приятные изображения немного меньше: 51 исследование, 4517 человек.",
+    "en": "LPP to positive pictures is slightly smaller: 51 studies, 4,517 people.",
+    "refs": [
+     "santopetro2026"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Асимметрия лобной альфы не подтвердилась: d = −0,007 (от −0,090 до 0,075) при 1883 людях с депрессией и 2161 без неё. Ранний метаанализ сообщал об умеренном эффекте.",
+    "en": "Frontal alpha asymmetry did not hold up: d = -0.007 (-0.090 to 0.075) with 1,883 people with depression and 2,161 without. An early meta-analysis had reported a moderate effect.",
+    "refs": [
+     "vandervinne2017",
+     "thibodeau2006"
+    ]
+   },
+   {
+    "ru": "Из 270 вариантов анализа асимметрии на пяти выборках значимы только 13.",
+    "en": "Only 13 of 270 asymmetry analyses across five samples were significant.",
+    "refs": [
+     "kolodziej2021"
+    ]
+   },
+   {
+    "ru": "Данные об ERN и RewP имеют доказательную ценность, но слабую: мощность исследований 20–27 %.",
+    "en": "The ERN and RewP literature has evidential value, but weak: study power was 20-27%.",
+    "refs": [
+     "clayson2020"
+    ]
+   },
+   {
+    "ru": "Связность в покое различается непоследовательно; направление различий определить нельзя (52 исследования).",
+    "en": "Resting connectivity differences are inconsistent and their direction cannot be determined (52 studies).",
+    "refs": [
+     "miljevic2023"
+    ]
+   },
+   {
+    "ru": "Обычная сложность Лемпеля — Зива не различила группы по 11 человек; многомасштабный вариант различил, но выборка слишком мала для вывода.",
+    "en": "Standard Lempel-Ziv complexity did not separate groups of 11; a multiscale variant did, but the sample is too small to conclude anything.",
+    "refs": [
+     "kalev2015"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы с точной отметкой стимулов",
+   "en": "Laboratory systems with precise stimulus markers"
+  },
+  "electrodes": [
+   "F3",
+   "F4",
+   "Fz",
+   "FCz",
+   "Cz",
+   "Pz"
+  ],
+  "min_fs": 250,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "Асимметрию, RewP и P300 записать можно. Средние различия малы и на одного человека не переносятся; времени отметок нужна аппаратная проверка.",
+    "en": "Asymmetry, RewP and P300 can be recorded. Average differences are small and do not transfer to one person; marker timing needs a hardware check."
+   }
+  },
+  "methods": {
+   "ru": "Асимметрия: ln F4 − ln F3 с раздельной оценкой апериодического фона. RewP: разность ответов на выигрыш и проигрыш.",
+   "en": "Asymmetry: ln F4 - ln F3 with the aperiodic background estimated separately. RewP: win minus loss difference wave."
+  },
+  "refs": [
+   "santopetro2025",
+   "keren2018",
+   "tseng2021",
+   "santopetro2026",
+   "vandervinne2017",
+   "thibodeau2006",
+   "kolodziej2021",
+   "clayson2020",
+   "miljevic2023",
+   "kalev2015",
+   "smith2017",
+   "proudfit2015"
+  ]
+ },
+ {
+  "id": "autism",
+  "title": {
+   "ru": "Аутизм",
+   "en": "Autism"
+  },
+  "measures": [
+   {
+    "id": "mmn",
+    "name": {
+     "ru": "негативность рассогласования (MMN)",
+     "en": "mismatch negativity (MMN)"
+    }
+   },
+   {
+    "id": "n1p2",
+    "name": {
+     "ru": "слуховые N1 и P2",
+     "en": "auditory N1 and P2"
+    }
+   },
+   {
+    "id": null,
+    "name": {
+     "ru": "мощность диапазонов",
+     "en": "band power"
+    }
+   },
+   {
+    "id": "mu_erd",
+    "name": {
+     "ru": "подавление мю-ритма",
+     "en": "mu suppression"
+    }
+   },
+   {
+    "id": "ern",
+    "name": {
+     "ru": "негативность ошибки (ERN)",
+     "en": "error-related negativity (ERN)"
+    }
+   },
+   {
+    "id": "aperiodic",
+    "name": {
+     "ru": "апериодический наклон спектра",
+     "en": "aperiodic spectral exponent"
+    }
+   }
+  ],
+  "measure_ids": [
+   "mmn",
+   "n1p2",
+   "mu_erd",
+   "ern",
+   "aperiodic"
+  ],
+  "findings": [
+   {
+    "ru": "В покое относительная альфа ниже (g = −0,35), гамма выше (относительная g = 1,06), тета и бета сходны: 41 исследование, 1246 аутичных и 1455 нейротипичных людей. Разброс результатов большой.",
+    "en": "At rest relative alpha is lower (g = -0.35) and gamma higher (relative g = 1.06), theta and beta are similar: 41 studies, 1,246 autistic and 1,455 neurotypical people. Heterogeneity is substantial.",
+    "refs": [
+     "neo2023"
+    ]
+   },
+   {
+    "ru": "Ранние ответы на тоны: P1 позже (g = 0,34), N2 меньше (g = −0,37); амплитуды N1b и P2 практически не различались.",
+    "en": "Early responses to tones: later P1 (g = 0.34) and smaller N2 (g = -0.37); N1b and P2 amplitudes showed no practical difference.",
+    "refs": [
+     "williams2021"
+    ]
+   },
+   {
+    "ru": "MMN меньше у детей и подростков в заданиях с несколькими видами отклонений (g = 0,25) и больше у взрослых (g = −0,26); на фонемы меньше (g = 0,41).",
+    "en": "MMN is smaller in children and adolescents in multi-deviant designs (g = 0.25) and larger in adults (g = -0.26); smaller for phonemes (g = 0.41).",
+    "refs": [
+     "sapeytriomphe2025"
+    ]
+   },
+   {
+    "ru": "Негативность ошибки меньше: g = −0,61 (от −1,10 до −0,13).",
+    "en": "Error-related negativity is smaller: g = -0.61 (-1.10 to -0.13).",
+    "refs": [
+     "bellato2021"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Метаанализы MMN расходятся: 67 экспериментов вместе не дали различия групп, анализ 2026 года тоже не нашёл его ни для слуха, ни для зрения, а анализ 2020 года называл снижение устойчивым.",
+    "en": "MMN meta-analyses disagree: 67 pooled experiments gave no group difference, a 2026 analysis also found none for hearing or vision, while a 2020 analysis called the reduction robust.",
+    "refs": [
+     "schwartz2018",
+     "vassall2026",
+     "chen2020"
+    ]
+   },
+   {
+    "ru": "Подавление мю-ритма не дало надёжных доказательств роли зеркальной системы при аутизме.",
+    "en": "Mu suppression has not provided robust evidence for a mirror system role in autism.",
+    "refs": [
+     "hobson2017"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы с точной отметкой стимулов",
+   "en": "Laboratory systems with precise stimulus markers"
+  },
+  "electrodes": [
+   "Fz",
+   "FCz",
+   "Cz",
+   "C3",
+   "C4",
+   "Pz"
+  ],
+  "min_fs": 250,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "MMN, N1/P2 и альфа доступны на Fz и Cz. Гамму над шумом мышц шестью каналами надёжно не выделить; картина по голове недоступна.",
+    "en": "MMN, N1/P2 and alpha are available at Fz and Cz. Gamma cannot be separated from muscle noise with six channels; scalp topography is unavailable."
+   }
+  },
+  "methods": {
+   "ru": "Пассивный ряд звуков с редкими отклонениями, разность «редкий − частый», уравновешенные стимулы.",
+   "en": "Passive tone sequence with rare deviants, deviant minus standard, counterbalanced stimuli."
+  },
+  "refs": [
+   "neo2023",
+   "williams2021",
+   "sapeytriomphe2025",
+   "bellato2021",
+   "schwartz2018",
+   "vassall2026",
+   "chen2020",
+   "hobson2017"
+  ]
+ },
+ {
+  "id": "adhd",
+  "title": {
+   "ru": "СДВГ",
+   "en": "ADHD"
+  },
+  "measures": [
+   {
+    "id": "tbr",
+    "name": {
+     "ru": "отношение тета/бета",
+     "en": "theta/beta ratio"
+    }
+   },
+   {
+    "id": "p300",
+    "name": {
+     "ru": "P300",
+     "en": "P300"
+    }
+   },
+   {
+    "id": "pe",
+    "name": {
+     "ru": "позитивность ошибки (Pe)",
+     "en": "error positivity (Pe)"
+    }
+   },
+   {
+    "id": "ern",
+    "name": {
+     "ru": "негативность ошибки (ERN)",
+     "en": "error-related negativity (ERN)"
+    }
+   },
+   {
+    "id": "n2",
+    "name": {
+     "ru": "N2 в задачах контроля",
+     "en": "N2 in control tasks"
+    }
+   },
+   {
+    "id": "aperiodic",
+    "name": {
+     "ru": "апериодический наклон спектра",
+     "en": "aperiodic spectral exponent"
+    }
+   },
+   {
+    "id": "frontal_theta",
+    "name": {
+     "ru": "лобная срединная тета",
+     "en": "frontal midline theta"
+    }
+   }
+  ],
+  "measure_ids": [
+   "tbr",
+   "p300",
+   "pe",
+   "ern",
+   "n2",
+   "aperiodic",
+   "frontal_theta"
+  ],
+  "findings": [
+   {
+    "ru": "Поздние ответы P300, CNV и Pe слабее, эффекты умеренные (|d| от 0,32 до 0,57): 52 статьи, 1576 человек с СДВГ и 1794 без него.",
+    "en": "Later responses P300, CNV and Pe are weaker with moderate effects (|d| 0.32 to 0.57): 52 articles, 1,576 people with ADHD and 1,794 without.",
+    "refs": [
+     "kaiser2020"
+    ]
+   },
+   {
+    "ru": "У взрослых P300 меньше: d = −0,55, шесть исследований.",
+    "en": "In adults P300 is smaller: d = -0.55, six studies.",
+    "refs": [
+     "szuromi2011"
+    ]
+   },
+   {
+    "ru": "Изменения ритмов в задачах слабее: рост теты d = −0,25, спад альфы d = 0,44, рост беты d = −0,33.",
+    "en": "Rhythm changes during tasks are weaker: theta increase d = -0.25, alpha decrease d = 0.44, beta increase d = -0.33.",
+    "refs": [
+     "michelini2022"
+    ]
+   },
+   {
+    "ru": "Апериодический наклон спектра в двух выборках детей и подростков более пологий.",
+    "en": "The aperiodic spectrum was flatter in two samples of children and adolescents.",
+    "refs": [
+     "ostlund2021",
+     "arnett2024"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Различие по тета/бета со временем уменьшалось. Для 6–13 лет получено 0,75, но авторы считают это завышением и отказываются от диагностического применения.",
+    "en": "The theta/beta difference shrank over the years. The estimate for ages 6-13 was 0.75, but the authors consider it inflated and reject diagnostic use.",
+    "refs": [
+     "arns2013"
+    ]
+   },
+   {
+    "ru": "Пять способов расчёта тета/бета дали разные числа, но ни один не отличил детей с СДВГ.",
+    "en": "Five ways of computing theta/beta gave different values, yet none distinguished children with ADHD.",
+    "refs": [
+     "vandijk2020"
+    ]
+   },
+   {
+    "ru": "Американская академия неврологии: тета/бета не следует использовать для подтверждения СДВГ.",
+    "en": "American Academy of Neurology: theta/beta should not be used to confirm ADHD.",
+    "refs": [
+     "gloss2016"
+    ]
+   },
+   {
+    "ru": "Подтипы ЭЭГ не связаны с поведением (417 детей и подростков).",
+    "en": "EEG subtypes were not associated with behavior (417 children and adolescents).",
+    "refs": [
+     "boxum2025"
+    ]
+   },
+   {
+    "ru": "Нейрофидбэк по тета/бета не превзошёл контроль (d = 0,01 в конце курса). В 38 испытаниях оценки вслепую улучшения не показали: 0,04 (от −0,10 до 0,18).",
+    "en": "Theta/beta neurofeedback did not beat control (d = 0.01 at treatment end). Across 38 trials blinded ratings showed no improvement: 0.04 (-0.10 to 0.18).",
+    "refs": [
+     "nfgroup2021",
+     "westwood2025"
+    ]
+   },
+   {
+    "ru": "Тета/бета отражает прежде всего апериодический фон, а не сами ритмы.",
+    "en": "Theta/beta mostly reflects the aperiodic background rather than the rhythms.",
+    "refs": [
+     "donoghue2020ratio"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы, запись покоя с открытыми и закрытыми глазами",
+   "en": "Laboratory systems, rest with eyes open and closed"
+  },
+  "electrodes": [
+   "Fz",
+   "FCz",
+   "Cz",
+   "Pz"
+  ],
+  "min_fs": 250,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "Тета/бета на Cz и P300 на Pz записать можно, но выводов о СДВГ они не дают.",
+    "en": "Theta/beta at Cz and P300 at Pz can be recorded, but they support no conclusion about ADHD."
+   }
+  },
+  "methods": {
+   "ru": "Тета/бета всегда вместе с апериодическим наклоном и пиком альфы. P300: редкие цели и как можно больше чистых проб.",
+   "en": "Theta/beta always together with the aperiodic exponent and alpha peak. P300: rare targets and as many clean trials as possible."
+  },
+  "refs": [
+   "kaiser2020",
+   "szuromi2011",
+   "michelini2022",
+   "ostlund2021",
+   "arnett2024",
+   "arns2013",
+   "vandijk2020",
+   "gloss2016",
+   "boxum2025",
+   "nfgroup2021",
+   "westwood2025",
+   "donoghue2020ratio",
+   "finley2022"
+  ]
+ },
+ {
+  "id": "anxiety",
+  "title": {
+   "ru": "Тревога",
+   "en": "Anxiety"
+  },
+  "measures": [
+   {
+    "id": "ern",
+    "name": {
+     "ru": "негативность ошибки (ERN)",
+     "en": "error-related negativity (ERN)"
+    }
+   },
+   {
+    "id": "frontal_theta",
+    "name": {
+     "ru": "лобная срединная тета",
+     "en": "frontal midline theta"
+    }
+   },
+   {
+    "id": "p300",
+    "name": {
+     "ru": "P300",
+     "en": "P300"
+    }
+   },
+   {
+    "id": "n2",
+    "name": {
+     "ru": "N2 в задачах контроля",
+     "en": "N2 in control tasks"
+    }
+   },
+   {
+    "id": "faa",
+    "name": {
+     "ru": "асимметрия лобной альфы F3/F4",
+     "en": "frontal alpha asymmetry F3/F4"
+    }
+   },
+   {
+    "id": null,
+    "name": {
+     "ru": "поздний позитивный потенциал (LPP)",
+     "en": "late positive potential (LPP)"
+    }
+   }
+  ],
+  "measure_ids": [
+   "ern",
+   "frontal_theta",
+   "p300",
+   "n2",
+   "faa"
+  ],
+  "findings": [
+   {
+    "ru": "Негативность ошибки немного больше. С поправкой на публикационное смещение r = −0,12 вместо −0,19 (58 выборок, 3819 человек); значимы лишь половина исследований.",
+    "en": "Error-related negativity is slightly larger. After correction for publication bias r = -0.12 instead of -0.19 (58 samples, 3,819 people); only half of the studies were significant.",
+    "refs": [
+     "saunders2020"
+    ]
+   },
+   {
+    "ru": "Связь сильнее для беспокойства (r = −0,35), чем для других видов тревоги (r = −0,09).",
+    "en": "The link is stronger for worry (r = -0.35) than for other forms of anxiety (r = -0.09).",
+    "refs": [
+     "moser2013"
+    ]
+   },
+   {
+    "ru": "При генерализованном тревожном расстройстве P300 меньше (g = −0,54), ERN больше (g = −0,42): 37 исследований.",
+    "en": "In generalized anxiety disorder P300 is smaller (g = -0.54) and ERN larger (g = -0.42): 37 studies.",
+    "refs": [
+     "xie2025"
+    ]
+   },
+   {
+    "ru": "Сигналы лобной теты в ситуациях неопределённости связаны с тревожностью.",
+    "en": "Frontal theta signals under uncertainty are related to anxiety.",
+    "refs": [
+     "cavanagh2015"
+    ]
+   },
+   {
+    "ru": "При социальной тревоге ответы P1, P2 и P3/LPP на лица больше (27 публикаций, 1032 человека).",
+    "en": "In social anxiety P1, P2 and P3/LPP responses to faces are larger (27 publications, 1,032 people).",
+    "refs": [
+     "pei2023"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Эффект ERN у смешанных и субклинических групп не найден, а самые большие оценки сопровождались признаками публикационного смещения.",
+    "en": "No ERN effect was found in mixed and subclinical groups, and the largest estimates came with signs of publication bias.",
+    "refs": [
+     "saunders2020"
+    ]
+   },
+   {
+    "ru": "Эффект ERN не специфичен: он относится к широкому кругу тревожных и навязчивых черт (99 статей, 8123 человека).",
+    "en": "The ERN effect is not specific: it spans anxious and obsessive-compulsive traits (99 articles, 8,123 people).",
+    "refs": [
+     "pasion2019"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы с точной отметкой стимулов",
+   "en": "Laboratory systems with precise stimulus markers"
+  },
+  "electrodes": [
+   "Fz",
+   "FCz",
+   "Cz",
+   "Pz"
+  ],
+  "min_fs": 250,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "ERN и тета доступны на FCz и Cz, если задание даёт достаточно ошибок. Связь с тревогой видна только в больших группах.",
+    "en": "ERN and theta are available at FCz and Cz if the task yields enough errors. The link with anxiety is visible only in large groups."
+   }
+  },
+  "methods": {
+   "ru": "Фланговая задача или «можно/нельзя», привязка к нажатию, не меньше 6–8 ошибок.",
+   "en": "Flanker or go/no-go task, response-locked, at least 6-8 errors."
+  },
+  "refs": [
+   "saunders2020",
+   "moser2013",
+   "xie2025",
+   "cavanagh2015",
+   "pei2023",
+   "pasion2019",
+   "olvet2009"
+  ]
+ },
+ {
+  "id": "ocd",
+  "title": {
+   "ru": "ОКР",
+   "en": "OCD"
+  },
+  "measures": [
+   {
+    "id": "ern",
+    "name": {
+     "ru": "негативность ошибки (ERN)",
+     "en": "error-related negativity (ERN)"
+    }
+   },
+   {
+    "id": "pe",
+    "name": {
+     "ru": "позитивность ошибки (Pe)",
+     "en": "error positivity (Pe)"
+    }
+   },
+   {
+    "id": "rewp",
+    "name": {
+     "ru": "позитивность награды (RewP, FRN)",
+     "en": "reward positivity (RewP, FRN)"
+    }
+   },
+   {
+    "id": "wpli",
+    "name": {
+     "ru": "фазовая связность wPLI",
+     "en": "wPLI phase connectivity"
+    }
+   }
+  ],
+  "measure_ids": [
+   "ern",
+   "pe",
+   "rewp",
+   "wpli"
+  ],
+  "findings": [
+   {
+    "ru": "Негативность ошибки больше: g = 0,54 (от 0,44 до 0,65); Pe g = 0,51, FRN g = 0,50.",
+    "en": "Error-related negativity is larger: g = 0.54 (0.44 to 0.65); Pe g = 0.51, FRN g = 0.50.",
+    "refs": [
+     "bellato2021"
+    ]
+   },
+   {
+    "ru": "Эффект держится в задачах с конфликтом ответов (−0,55) и исчезает без конфликта (−0,10); с тяжестью и возрастом не связан.",
+    "en": "The effect holds in response-conflict tasks (-0.55) and vanishes without conflict (-0.10); it is unrelated to severity and age.",
+    "refs": [
+     "riesel2019"
+    ]
+   },
+   {
+    "ru": "У детей и подростков ERN тоже больше: девять исследований.",
+    "en": "ERN is also larger in children and adolescents: nine studies.",
+    "refs": [
+     "lamothe2025"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "ERN увеличена и при тревоге, и при синдроме Туретта, поэтому не указывает на одно состояние.",
+    "en": "ERN is also larger in anxiety and Tourette syndrome, so it does not point to one condition.",
+    "refs": [
+     "riesel2019",
+     "bellato2021"
+    ]
+   },
+   {
+    "ru": "Данных о связности мало (10 исследований ЭЭГ), вне дельты и альфы они противоречивы.",
+    "en": "Connectivity evidence is scarce (10 EEG studies) and inconsistent outside delta and alpha.",
+    "refs": [
+     "perera2024"
+    ]
+   },
+   {
+    "ru": "Амплитуда ERN различается даже между версиями одной фланговой задачи.",
+    "en": "ERN amplitude differs even between versions of the same flanker task.",
+    "refs": [
+     "clayson2024"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы с точной отметкой стимулов",
+   "en": "Laboratory systems with precise stimulus markers"
+  },
+  "electrodes": [
+   "Fz",
+   "FCz",
+   "Cz",
+   "Pz"
+  ],
+  "min_fs": 250,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "ERN и Pe записываются на FCz, Cz и Pz. Для сравнения нужна одна и та же версия задачи и проверенное время нажатия.",
+    "en": "ERN and Pe can be recorded at FCz, Cz and Pz. Comparison needs the same task version and verified response timing."
+   }
+  },
+  "methods": {
+   "ru": "Фланговая задача, разность «ошибка − верный ответ».",
+   "en": "Flanker task, error minus correct difference."
+  },
+  "refs": [
+   "bellato2021",
+   "riesel2019",
+   "lamothe2025",
+   "perera2024",
+   "clayson2024",
+   "olvet2009"
+  ]
+ },
+ {
+  "id": "emotion_regulation",
+  "title": {
+   "ru": "Регуляция эмоций",
+   "en": "Emotion regulation"
+  },
+  "measures": [
+   {
+    "id": null,
+    "name": {
+     "ru": "поздний позитивный потенциал (LPP)",
+     "en": "late positive potential (LPP)"
+    }
+   },
+   {
+    "id": "faa",
+    "name": {
+     "ru": "асимметрия лобной альфы F3/F4",
+     "en": "frontal alpha asymmetry F3/F4"
+    }
+   },
+   {
+    "id": "frontal_theta",
+    "name": {
+     "ru": "лобная срединная тета",
+     "en": "frontal midline theta"
+    }
+   }
+  ],
+  "measure_ids": [
+   "faa",
+   "frontal_theta"
+  ],
+  "findings": [
+   {
+    "ru": "LPP в центрально-теменной области меняется, когда человек управляет эмоцией, особенно при переоценке: 48 исследований, 150 эффектов.",
+    "en": "LPP over centro-parietal sites changes when a person regulates emotion, especially by reappraisal: 48 studies, 150 effects.",
+    "refs": [
+     "zou2026"
+    ]
+   },
+   {
+    "ru": "LPP отражает значимость стимула и может быть родственен P300.",
+    "en": "LPP reflects stimulus significance and may be related to P300.",
+    "refs": [
+     "hajcak2020"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "В других областях головы эффект незначим.",
+    "en": "The effect is not significant at other scalp regions.",
+    "refs": [
+     "zou2026"
+    ]
+   },
+   {
+    "ru": "Результаты переоценки смешанные и зависят от стимулов и обстановки.",
+    "en": "Reappraisal results are mixed and depend on stimuli and context.",
+    "refs": [
+     "macnamara2022"
+    ]
+   },
+   {
+    "ru": "Асимметрия лобной альфы не менялась при регуляции ни в основной, ни в независимой выборке.",
+    "en": "Frontal alpha asymmetry did not change with regulation in either the main or an independent sample.",
+    "refs": [
+     "zsigo2024"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы с точной отметкой стимулов",
+   "en": "Laboratory systems with precise stimulus markers"
+  },
+  "electrodes": [
+   "Cz",
+   "CPz",
+   "Pz",
+   "P3",
+   "P4"
+  ],
+  "min_fs": 250,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "LPP длится секунды, поэтому терпим к малой погрешности времени. Нужен проверенный набор изображений и постоянный контакт электродов.",
+    "en": "LPP lasts for seconds, so small timing errors matter less. It needs a validated picture set and stable electrode contact."
+   }
+  },
+  "methods": {
+   "ru": "Среднее на Pz и CPz после показа изображения: «смотреть» против «переоценить».",
+   "en": "Mean at Pz and CPz after picture onset: view versus reappraise."
+  },
+  "refs": [
+   "zou2026",
+   "hajcak2020",
+   "macnamara2022",
+   "zsigo2024",
+   "harmonjones2018"
+  ]
+ },
+ {
+  "id": "cognitive_control",
+  "title": {
+   "ru": "Когнитивный контроль",
+   "en": "Cognitive control"
+  },
+  "measures": [
+   {
+    "id": "frontal_theta",
+    "name": {
+     "ru": "лобная срединная тета",
+     "en": "frontal midline theta"
+    }
+   },
+   {
+    "id": "n2",
+    "name": {
+     "ru": "N2 в задачах контроля",
+     "en": "N2 in control tasks"
+    }
+   },
+   {
+    "id": "ern",
+    "name": {
+     "ru": "негативность ошибки (ERN)",
+     "en": "error-related negativity (ERN)"
+    }
+   },
+   {
+    "id": "pe",
+    "name": {
+     "ru": "позитивность ошибки (Pe)",
+     "en": "error positivity (Pe)"
+    }
+   }
+  ],
+  "measure_ids": [
+   "frontal_theta",
+   "n2",
+   "ern",
+   "pe"
+  ],
+  "findings": [
+   {
+    "ru": "Срединная лобная тета растёт, когда нужен контроль: конфликт, ошибка, неожиданность.",
+    "en": "Midfrontal theta rises when control is needed: conflict, error, surprise.",
+    "refs": [
+     "cavanagh2014"
+    ]
+   },
+   {
+    "ru": "Передний N2 включает отдельные части, связанные с контролем и с несовпадением.",
+    "en": "The anterior N2 has separate parts related to control and to mismatch.",
+    "refs": [
+     "folstein2008"
+    ]
+   },
+   {
+    "ru": "ERN и Pe устойчивы уже при 6–8 ошибках.",
+    "en": "ERN and Pe become stable with as few as 6-8 errors.",
+    "refs": [
+     "olvet2009"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "При удвоении рекомендованного числа проб мощность во многих условиях росла более чем вдвое: минимум для устойчивости не означает достаточную мощность.",
+    "en": "Doubling the recommended number of trials more than doubled power in many conditions: the minimum for stability is not enough for power.",
+    "refs": [
+     "boudewyn2018"
+    ]
+   },
+   {
+    "ru": "Три версии фланговой задачи дают разные значения ERN (172 человека, два центра).",
+    "en": "Three flanker versions give different ERN values (172 people, two sites).",
+    "refs": [
+     "clayson2024"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы с точной отметкой стимулов",
+   "en": "Laboratory systems with precise stimulus markers"
+  },
+  "electrodes": [
+   "Fz",
+   "FCz",
+   "Cz",
+   "Pz"
+  ],
+  "min_fs": 250,
+  "feasibility": {
+   "level": "yes",
+   "why": {
+    "ru": "Эффекты лежат на средней линии и видны внутри одного человека.",
+    "en": "The effects lie on the midline and can be seen within one person."
+   }
+  },
+  "methods": {
+   "ru": "Фланговая задача, «можно/нельзя» или Струп; тета 4–8 Гц и N2 на FCz.",
+   "en": "Flanker, go/no-go or Stroop; theta 4-8 Hz and N2 at FCz."
+  },
+  "refs": [
+   "cavanagh2014",
+   "folstein2008",
+   "olvet2009",
+   "boudewyn2018",
+   "clayson2024"
+  ]
+ },
+ {
+  "id": "sensory_sensitivity",
+  "title": {
+   "ru": "Сенсорная чувствительность",
+   "en": "Sensory sensitivity"
+  },
+  "measures": [
+   {
+    "id": "n1p2",
+    "name": {
+     "ru": "слуховые N1 и P2",
+     "en": "auditory N1 and P2"
+    }
+   },
+   {
+    "id": null,
+    "name": {
+     "ru": "мощность диапазонов",
+     "en": "band power"
+    }
+   },
+   {
+    "id": "aperiodic",
+    "name": {
+     "ru": "апериодический наклон спектра",
+     "en": "aperiodic spectral exponent"
+    }
+   },
+   {
+    "id": "alpha_reactivity",
+    "name": {
+     "ru": "реакция альфы на открывание глаз",
+     "en": "alpha reactivity to eye opening"
+    }
+   }
+  ],
+  "measure_ids": [
+   "n1p2",
+   "aperiodic",
+   "alpha_reactivity"
+  ],
+  "findings": [
+   {
+    "ru": "Оценка чувствительности по опроснику положительно связана с бета-мощностью при открытых глазах (115 человек); при закрытых глазах связи нет.",
+    "en": "Questionnaire sensitivity correlates positively with beta power with eyes open (115 people); there is no link with eyes closed.",
+    "refs": [
+     "meinersen2023"
+    ]
+   },
+   {
+    "ru": "Опросники показывают большие различия чувствительности при аутизме (55 исследований), но это самоотчёт, а не ЭЭГ.",
+    "en": "Questionnaires show large sensitivity differences in autism (55 studies), but this is self-report, not EEG.",
+    "refs": [
+     "bensasson2019"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Связь с бетой получена в одной выборке; независимого повторения в нашем списке источников нет.",
+    "en": "The beta link comes from one sample; our source list contains no independent replication.",
+    "refs": [
+     "meinersen2023"
+    ]
+   },
+   {
+    "ru": "Подавление ответа на второй щелчок при аутизме отличалось в основном из-за меньшего ответа на первый.",
+    "en": "Paired-click gating in autism differed mostly because the first response was smaller.",
+    "refs": [
+     "williams2021"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы с точной отметкой стимулов",
+   "en": "Laboratory systems with precise stimulus markers"
+  },
+  "electrodes": [
+   "Fz",
+   "Cz",
+   "C3",
+   "C4",
+   "O1",
+   "O2"
+  ],
+  "min_fs": 250,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "Ответы на звук разной громкости и опросник доступны. Бета на висках и лбу легко смешивается с мышцами.",
+    "en": "Responses to sounds of different loudness and a questionnaire are available. Beta at temporal and frontal sites is easily confused with muscle."
+   }
+  },
+  "methods": {
+   "ru": "N1/P2 на звуки нескольких уровней, покой с открытыми глазами, контроль мышц.",
+   "en": "N1/P2 to several sound levels, eyes-open rest, muscle control."
+  },
+  "refs": [
+   "meinersen2023",
+   "bensasson2019",
+   "williams2021"
+  ]
+ },
+ {
+  "id": "attention",
+  "title": {
+   "ru": "Внимание",
+   "en": "Attention"
+  },
+  "measures": [
+   {
+    "id": "p300",
+    "name": {
+     "ru": "P300",
+     "en": "P300"
+    }
+   },
+   {
+    "id": "alpha_reactivity",
+    "name": {
+     "ru": "реакция альфы на открывание глаз",
+     "en": "alpha reactivity to eye opening"
+    }
+   },
+   {
+    "id": "n2",
+    "name": {
+     "ru": "N2 в задачах контроля",
+     "en": "N2 in control tasks"
+    }
+   },
+   {
+    "id": "iaf",
+    "name": {
+     "ru": "индивидуальная частота альфы",
+     "en": "individual alpha frequency"
+    }
+   }
+  ],
+  "measure_ids": [
+   "p300",
+   "alpha_reactivity",
+   "n2",
+   "iaf"
+  ],
+  "findings": [
+   {
+    "ru": "P3b связан с вниманием и последующей обработкой в памяти, P3a — с лобными механизмами отвлечения.",
+    "en": "P3b is linked to attention and later memory processing, P3a to frontal stimulus-driven attention.",
+    "refs": [
+     "polich2007"
+    ]
+   },
+   {
+    "ru": "Альфа рассматривается как торможение ненужных областей.",
+    "en": "Alpha is viewed as inhibition of task-irrelevant regions.",
+    "refs": [
+     "jensen2010",
+     "klimesch2007"
+    ]
+   },
+   {
+    "ru": "При блуждании мыслей надёжнее всего уменьшаются P1, N1 и P3 (42 исследования).",
+    "en": "During mind wandering the most reliable change is smaller P1, N1 and P3 (42 studies).",
+    "refs": [
+     "kam2022"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "N2pc: 22 лаборатории и 779 записей подтвердили эффект для формы, а прямое повторение для цвета не удалось.",
+    "en": "N2pc: 22 labs and 779 datasets confirmed the effect for shape, while the direct replication for color failed.",
+    "refs": [
+     "constant2025"
+    ]
+   },
+   {
+    "ru": "Спектральные признаки блуждания мыслей менее устойчивы, чем вызванные ответы.",
+    "en": "Spectral signs of mind wandering are less robust than evoked responses.",
+    "refs": [
+     "kam2022"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы с точной отметкой стимулов",
+   "en": "Laboratory systems with precise stimulus markers"
+  },
+  "electrodes": [
+   "Fz",
+   "Cz",
+   "Pz",
+   "P3",
+   "P4",
+   "Oz"
+  ],
+  "min_fs": 250,
+  "feasibility": {
+   "level": "yes",
+   "why": {
+    "ru": "P300 на редкие цели — один из самых крупных ответов ЭЭГ. N2pc требует пары PO7/PO8 и контроля взгляда.",
+    "en": "P300 to rare targets is one of the largest EEG responses. N2pc needs the PO7/PO8 pair and gaze control."
+   }
+  },
+  "methods": {
+   "ru": "Редкие цели среди частых стимулов, P300 на Pz.",
+   "en": "Rare targets among frequent stimuli, P300 at Pz."
+  },
+  "refs": [
+   "polich2007",
+   "jensen2010",
+   "klimesch2007",
+   "kam2022",
+   "constant2025",
+   "krigolson2017"
+  ]
+ },
+ {
+  "id": "memory",
+  "title": {
+   "ru": "Рабочая память",
+   "en": "Working memory"
+  },
+  "measures": [
+   {
+    "id": "frontal_theta",
+    "name": {
+     "ru": "лобная срединная тета",
+     "en": "frontal midline theta"
+    }
+   },
+   {
+    "id": null,
+    "name": {
+     "ru": "мощность диапазонов",
+     "en": "band power"
+    }
+   },
+   {
+    "id": "p300",
+    "name": {
+     "ru": "P300",
+     "en": "P300"
+    }
+   }
+  ],
+  "measure_ids": [
+   "frontal_theta",
+   "p300"
+  ],
+  "findings": [
+   {
+    "ru": "В словесных задачах лобная тета в большинстве исследований растёт с нагрузкой; в зрительных данные неоднозначны (100 исследований).",
+    "en": "In verbal tasks frontal theta grows with load in most studies; visual results are equivocal (100 studies).",
+    "refs": [
+     "pavlov2022"
+    ]
+   },
+   {
+    "ru": "Частота альфы связана с общим фактором способностей (r = 0,40), но 100 занятий тренировки её не изменили.",
+    "en": "Alpha frequency correlates with general ability (r = 0.40), but 100 training sessions did not change it.",
+    "refs": [
+     "grandy2013b",
+     "grandy2013a"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Альфа с ростом нагрузки усиливалась примерно в 80 % словесных и 60 % зрительных исследований, в остальных снижалась.",
+    "en": "Alpha increased with load in about 80% of verbal and 60% of visual studies and decreased in the rest.",
+    "refs": [
+     "pavlov2022"
+    ]
+   },
+   {
+    "ru": "Связь контралатеральной активности с объёмом памяти в повторении на 304 людях: r = 0,15 вместо исходных 0,78.",
+    "en": "The link between contralateral delay activity and capacity in a replication with 304 people: r = 0.15 instead of the original 0.78.",
+    "refs": [
+     "strzelczyk2026"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы, запись покоя с открытыми и закрытыми глазами",
+   "en": "Laboratory systems, rest with eyes open and closed"
+  },
+  "electrodes": [
+   "Fz",
+   "F3",
+   "F4",
+   "Cz",
+   "Pz",
+   "Oz"
+  ],
+  "min_fs": 128,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "Тета и альфа под нагрузкой доступны внутри человека. Контралатеральной активности нужны боковые теменно-затылочные пары.",
+    "en": "Theta and alpha under load are available within a person. Contralateral delay activity needs lateral parieto-occipital pairs."
+   }
+  },
+  "methods": {
+   "ru": "n-back или удержание ряда с двумя уровнями нагрузки в случайном порядке.",
+   "en": "n-back or sequence maintenance with two load levels in random order."
+  },
+  "refs": [
+   "pavlov2022",
+   "grandy2013b",
+   "grandy2013a",
+   "strzelczyk2026"
+  ]
+ },
+ {
+  "id": "workload",
+  "title": {
+   "ru": "Умственная нагрузка",
+   "en": "Mental workload"
+  },
+  "measures": [
+   {
+    "id": "frontal_theta",
+    "name": {
+     "ru": "лобная срединная тета",
+     "en": "frontal midline theta"
+    }
+   },
+   {
+    "id": null,
+    "name": {
+     "ru": "мощность диапазонов",
+     "en": "band power"
+    }
+   }
+  ],
+  "measure_ids": [
+   "frontal_theta"
+  ],
+  "findings": [
+   {
+    "ru": "Тета растёт (g = 0,68; от 0,41 до 0,95), бета растёт (g = 0,50), альфа слегка падает (g = −0,25): 24 исследования, 723 человека.",
+    "en": "Theta rises (g = 0.68; 0.41 to 0.95), beta rises (g = 0.50), alpha falls slightly (g = -0.25): 24 studies, 723 people.",
+    "refs": [
+     "chikhi2022"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Лучший показатель — лобная тета; для альфы и беты связь менее однозначна.",
+    "en": "Frontal theta is the best index; alpha and beta are less straightforward.",
+    "refs": [
+     "chikhi2022"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы, запись покоя с открытыми и закрытыми глазами",
+   "en": "Laboratory systems, rest with eyes open and closed"
+  },
+  "electrodes": [
+   "Fz",
+   "F3",
+   "F4",
+   "Cz",
+   "Pz"
+  ],
+  "min_fs": 128,
+  "feasibility": {
+   "level": "yes",
+   "why": {
+    "ru": "Сравниваются условия внутри одной записи; нужны Fz и Pz.",
+    "en": "Conditions are compared within one recording; Fz and Pz are enough."
+   }
+  },
+  "methods": {
+   "ru": "Лёгкое и трудное задание вперемешку, одинаковые движения и экран.",
+   "en": "Easy and hard tasks interleaved, with the same movements and display."
+  },
+  "refs": [
+   "chikhi2022",
+   "zyma2019"
+  ]
+ },
+ {
+  "id": "fatigue",
+  "title": {
+   "ru": "Умственная усталость",
+   "en": "Mental fatigue"
+  },
+  "measures": [
+   {
+    "id": "frontal_theta",
+    "name": {
+     "ru": "лобная срединная тета",
+     "en": "frontal midline theta"
+    }
+   },
+   {
+    "id": null,
+    "name": {
+     "ru": "мощность диапазонов",
+     "en": "band power"
+    }
+   },
+   {
+    "id": "aperiodic",
+    "name": {
+     "ru": "апериодический наклон спектра",
+     "en": "aperiodic spectral exponent"
+    }
+   }
+  ],
+  "measure_ids": [
+   "frontal_theta",
+   "aperiodic"
+  ],
+  "findings": [
+   {
+    "ru": "После утомляющей работы растут тета (g = 1,03; от 0,79 до 1,60) и альфа (g = 0,85; от 0,47 до 1,43): 21 исследование.",
+    "en": "After fatiguing work theta (g = 1.03; 0.79 to 1.60) and alpha (g = 0.85; 0.47 to 1.43) increase: 21 studies.",
+    "refs": [
+     "tran2020"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Обзор 72 исследований: способы вызвать усталость и показатели сильно различаются, для ЭЭГ нужны новые данные.",
+    "en": "A review of 72 studies: fatigue protocols and outcomes vary widely and more EEG data are needed.",
+    "refs": [
+     "goodman2025"
+    ]
+   },
+   {
+    "ru": "Усталость трудно отделить от сонливости: альфа и тета растут и при ней.",
+    "en": "Fatigue is hard to separate from sleepiness, which also raises alpha and theta.",
+    "refs": [
+     "kaida2006"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы, запись покоя с открытыми и закрытыми глазами",
+   "en": "Laboratory systems, rest with eyes open and closed"
+  },
+  "electrodes": [
+   "Fz",
+   "Cz",
+   "Pz",
+   "O1",
+   "O2"
+  ],
+  "min_fs": 128,
+  "feasibility": {
+   "level": "yes",
+   "why": {
+    "ru": "Сравнение «до и после» внутри одного дня. Высыхание электродов меняет сигнал, поэтому нужен контроль контакта.",
+    "en": "Before-and-after comparison within one day. Drying electrodes change the signal, so contact must be checked."
+   }
+  },
+  "methods": {
+   "ru": "Покой до и после длинного задания, время реакции и самооценка.",
+   "en": "Rest before and after a long task, reaction time and self-rating."
+  },
+  "refs": [
+   "tran2020",
+   "goodman2025",
+   "kaida2006"
+  ]
+ },
+ {
+  "id": "drowsiness",
+  "title": {
+   "ru": "Сонливость",
+   "en": "Drowsiness"
+  },
+  "measures": [
+   {
+    "id": "alpha_reactivity",
+    "name": {
+     "ru": "реакция альфы на открывание глаз",
+     "en": "alpha reactivity to eye opening"
+    }
+   },
+   {
+    "id": "aperiodic",
+    "name": {
+     "ru": "апериодический наклон спектра",
+     "en": "aperiodic spectral exponent"
+    }
+   },
+   {
+    "id": "lzc",
+    "name": {
+     "ru": "сложность Лемпеля — Зива",
+     "en": "Lempel-Ziv complexity"
+    }
+   },
+   {
+    "id": null,
+    "name": {
+     "ru": "мощность диапазонов",
+     "en": "band power"
+    }
+   }
+  ],
+  "measure_ids": [
+   "alpha_reactivity",
+   "aperiodic",
+   "lzc"
+  ],
+  "findings": [
+   {
+    "ru": "Альфа, тета и коэффициент ослабления альфы росли вместе с оценкой сонливости (16 женщин, 24 сеанса у каждой).",
+    "en": "Alpha, theta and the alpha attenuation coefficient increased with rated sleepiness (16 women, 24 sessions each).",
+    "refs": [
+     "kaida2006"
+    ]
+   },
+   {
+    "ru": "Наклон спектра различает бодрствование, сон и наркоз, включая быстрый сон.",
+    "en": "The spectral slope separates wakefulness, sleep including REM, and anaesthesia.",
+    "refs": [
+     "lendner2020"
+    ]
+   },
+   {
+    "ru": "Энтропия сигнала различала бодрость, дремоту и сон у 60 человек.",
+    "en": "Signal entropy distinguished wakefulness, drowsiness and sleep in 60 people.",
+    "refs": [
+     "hadra2022"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Проверка шкалы сонливости сделана на 16 женщинах 33–43 лет; переносить числа на других нельзя.",
+    "en": "The sleepiness scale was validated on 16 women aged 33-43; the numbers do not transfer to others.",
+    "refs": [
+     "kaida2006"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы, запись покоя с открытыми и закрытыми глазами",
+   "en": "Laboratory systems, rest with eyes open and closed"
+  },
+  "electrodes": [
+   "Fpz",
+   "Cz",
+   "Pz",
+   "O1",
+   "Oz",
+   "O2"
+  ],
+  "min_fs": 128,
+  "feasibility": {
+   "level": "yes",
+   "why": {
+    "ru": "Затылочная альфа, тета и движения глаз доступны. Стадии сна по стандарту требуют ещё ЭОГ и ЭМГ подбородка.",
+    "en": "Occipital alpha, theta and eye movements are available. Standard sleep staging also needs EOG and chin EMG."
+   }
+  },
+  "methods": {
+   "ru": "Чередование открытых и закрытых глаз, шкала сонливости, время реакции.",
+   "en": "Alternating eyes open and closed, sleepiness scale, reaction time."
+  },
+  "refs": [
+   "kaida2006",
+   "lendner2020",
+   "hadra2022",
+   "cao2019"
+  ]
+ },
+ {
+  "id": "neuroplasticity",
+  "title": {
+   "ru": "Нейропластичность",
+   "en": "Neuroplasticity"
+  },
+  "measures": [
+   {
+    "id": "n1p2",
+    "name": {
+     "ru": "слуховые N1 и P2",
+     "en": "auditory N1 and P2"
+    }
+   },
+   {
+    "id": "iaf",
+    "name": {
+     "ru": "индивидуальная частота альфы",
+     "en": "individual alpha frequency"
+    }
+   }
+  ],
+  "measure_ids": [
+   "n1p2",
+   "iaf"
+  ],
+  "findings": [
+   {
+    "ru": "Зрительный ответ усиливается после частой зрительной стимуляции; эффект повторён у здоровых взрослых.",
+    "en": "The visual response grows after high-frequency visual stimulation; the effect was replicated in healthy adults.",
+    "refs": [
+     "rygvold2021"
+    ]
+   },
+   {
+    "ru": "Изменение N1b после стимуляции слабее при расстройствах шизофренического и биполярного спектра (200 человек в контроле).",
+    "en": "The N1b change after stimulation is weaker in schizophrenia and bipolar spectrum disorders (200 controls).",
+    "refs": [
+     "valstad2021"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Слуховой вариант повторился не полностью и со зрительным не связан.",
+    "en": "The auditory version replicated only partly and is unrelated to the visual one.",
+    "refs": [
+     "rygvold2021"
+    ]
+   },
+   {
+    "ru": "Устойчивость через две недели скромная, различия групп нет (38 и 27 человек).",
+    "en": "Two-week reliability is modest and there is no group difference (38 and 27 people).",
+    "refs": [
+     "wynn2019"
+    ]
+   },
+   {
+    "ru": "Частота альфы не изменилась после примерно 100 часов тренировки.",
+    "en": "Alpha frequency did not change after about 100 hours of training.",
+    "refs": [
+     "grandy2013a"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы с точной отметкой стимулов",
+   "en": "Laboratory systems with precise stimulus markers"
+  },
+  "electrodes": [
+   "Fz",
+   "Cz",
+   "Oz",
+   "O1",
+   "O2"
+  ],
+  "min_fs": 250,
+  "feasibility": {
+   "level": "no",
+   "why": {
+    "ru": "Зрительный вариант требует частого мерцания, оно в студии закрыто. Слуховой вариант сам по себе ненадёжен.",
+    "en": "The visual version needs rapid flicker, which is blocked in the studio. The auditory version is itself unreliable."
+   }
+  },
+  "methods": {
+   "ru": "Вызванный ответ до и после блока стимуляции.",
+   "en": "Evoked response before and after a stimulation block."
+  },
+  "refs": [
+   "rygvold2021",
+   "valstad2021",
+   "wynn2019",
+   "grandy2013a"
+  ]
+ },
+ {
+  "id": "stress",
+  "title": {
+   "ru": "Стресс",
+   "en": "Stress"
+  },
+  "measures": [
+   {
+    "id": null,
+    "name": {
+     "ru": "мощность диапазонов",
+     "en": "band power"
+    }
+   },
+   {
+    "id": "faa",
+    "name": {
+     "ru": "асимметрия лобной альфы F3/F4",
+     "en": "frontal alpha asymmetry F3/F4"
+    }
+   },
+   {
+    "id": "rewp",
+    "name": {
+     "ru": "позитивность награды (RewP, FRN)",
+     "en": "reward positivity (RewP, FRN)"
+    }
+   }
+  ],
+  "measure_ids": [
+   "faa",
+   "rewp"
+  ],
+  "findings": [
+   {
+    "ru": "Под социальным стрессом альфа снижается: g = 0,6, p = 0,001.",
+    "en": "Alpha decreases under psychosocial stress: g = 0.6, p = 0.001.",
+    "refs": [
+     "vanhollebeke2022"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Для беты (p = 0,29) и асимметрии лобной альфы (g = 0,01; p = 0,93) эффекта нет.",
+    "en": "There is no effect for beta (p = 0.29) or frontal alpha asymmetry (g = 0.01; p = 0.93).",
+    "refs": [
+     "vanhollebeke2022"
+    ]
+   },
+   {
+    "ru": "Связь стресса с RewP слабая и незначимая (13 исследований в метаанализе).",
+    "en": "The link between stress and RewP is weak and not significant (13 studies in the meta-analysis).",
+    "refs": [
+     "pegg2024"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы, запись покоя с открытыми и закрытыми глазами",
+   "en": "Laboratory systems, rest with eyes open and closed"
+  },
+  "electrodes": [
+   "F3",
+   "Fz",
+   "F4",
+   "Pz",
+   "O1",
+   "O2"
+  ],
+  "min_fs": 128,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "Изменение альфы внутри человека доступно, но так же действуют внимание, открытые глаза и движение.",
+    "en": "Within-person alpha change is available, but attention, open eyes and movement act the same way."
+   }
+  },
+  "methods": {
+   "ru": "Счёт с ограничением времени против спокойного счёта; пульс и самооценка.",
+   "en": "Timed versus relaxed arithmetic; heart rate and self-rating."
+  },
+  "refs": [
+   "vanhollebeke2022",
+   "pegg2024"
+  ]
+ },
+ {
+  "id": "reward",
+  "title": {
+   "ru": "Награда и обратная связь",
+   "en": "Reward and feedback"
+  },
+  "measures": [
+   {
+    "id": "rewp",
+    "name": {
+     "ru": "позитивность награды (RewP, FRN)",
+     "en": "reward positivity (RewP, FRN)"
+    }
+   },
+   {
+    "id": "p300",
+    "name": {
+     "ru": "P300",
+     "en": "P300"
+    }
+   }
+  ],
+  "measure_ids": [
+   "rewp",
+   "p300"
+  ],
+  "findings": [
+   {
+    "ru": "Отрицательность после проигрыша описывается как отсутствие положительного ответа на награду.",
+    "en": "The negativity after losses is described as the absence of a positive response to reward.",
+    "refs": [
+     "proudfit2015"
+    ]
+   },
+   {
+    "ru": "RewP получен на недорогом переносном приборе без аппаратных отметок событий.",
+    "en": "RewP has been obtained with a low-cost portable device without hardware event markers.",
+    "refs": [
+     "krigolson2017"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Повторение в 13 лабораториях: FRN зависит и от знака, и от неожиданности результата; исходная работа подтверждена частично.",
+    "en": "Replication in 13 labs: FRN depends on both valence and expectancy; the original study was only partly confirmed.",
+    "refs": [
+     "paul2025"
+    ]
+   },
+   {
+    "ru": "Сухие электроды дают меньшую амплитуду и больше шума, но хорошую внутреннюю согласованность.",
+    "en": "Dry electrodes give smaller amplitudes and more noise, but good internal consistency.",
+    "refs": [
+     "burani2026"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы с точной отметкой стимулов",
+   "en": "Laboratory systems with precise stimulus markers"
+  },
+  "electrodes": [
+   "Fz",
+   "FCz",
+   "Cz",
+   "Pz"
+  ],
+  "min_fs": 250,
+  "feasibility": {
+   "level": "yes",
+   "why": {
+    "ru": "Ответ лежит на FCz и Cz, задание короткое.",
+    "en": "The response is at FCz and Cz and the task is short."
+   }
+  },
+  "methods": {
+   "ru": "Выбор из двух дверей с выигрышем и проигрышем поровну, разность на FCz.",
+   "en": "Two-door choice with equal wins and losses, difference wave at FCz."
+  },
+  "refs": [
+   "proudfit2015",
+   "krigolson2017",
+   "paul2025",
+   "burani2026"
+  ]
+ },
+ {
+  "id": "action_observation",
+  "title": {
+   "ru": "Наблюдение за действием и «зеркальная» система",
+   "en": "Action observation and the mirror system"
+  },
+  "measures": [
+   {
+    "id": "mu_erd",
+    "name": {
+     "ru": "подавление мю-ритма",
+     "en": "mu suppression"
+    }
+   }
+  ],
+  "measure_ids": [
+   "mu_erd"
+  ],
+  "findings": [
+   {
+    "ru": "Мю-ритм слабеет при выполнении движения (d = 0,46) и при наблюдении за ним (d = 0,31): 85 исследований, 1707 человек.",
+    "en": "Mu weakens during movement (d = 0.46) and while observing it (d = 0.31): 85 studies, 1,707 people.",
+    "refs": [
+     "fox2016"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "В опыте с 61 участником у 16–21 % подавления не было даже в лучших условиях; эффект слаб и смешивается с альфой внимания.",
+    "en": "In a study with 61 participants 16-21% showed no suppression even in the best condition; the effect is weak and confounded with attention-related alpha.",
+    "refs": [
+     "hobson2016"
+    ]
+   },
+   {
+    "ru": "Обзор: подавление мю не доказало роль зеркальных нейронов в речи, общении и аутизме.",
+    "en": "Review: mu suppression has not demonstrated a mirror neuron role in language, social processes or autism.",
+    "refs": [
+     "hobson2017"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы, запись покоя с открытыми и закрытыми глазами",
+   "en": "Laboratory systems, rest with eyes open and closed"
+  },
+  "electrodes": [
+   "C3",
+   "Cz",
+   "C4",
+   "O1",
+   "Oz",
+   "O2"
+  ],
+  "min_fs": 128,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "Мю на C3 и C4 вместе с затылочной альфой помещаются в шесть каналов. Вывод о зеркальных нейронах сделать нельзя.",
+    "en": "Mu at C3 and C4 together with occipital alpha fits six channels. No conclusion about mirror neurons is possible."
+   }
+  },
+  "methods": {
+   "ru": "Движение, наблюдение руки и наблюдение узора; затылок как контроль внимания.",
+   "en": "Movement, hand observation and pattern observation; occipital sites as attention control."
+  },
+  "refs": [
+   "fox2016",
+   "hobson2016",
+   "hobson2017"
+  ]
+ },
+ {
+  "id": "psychosis",
+  "title": {
+   "ru": "Шизофрения и психоз",
+   "en": "Schizophrenia and psychosis"
+  },
+  "measures": [
+   {
+    "id": "mmn",
+    "name": {
+     "ru": "негативность рассогласования (MMN)",
+     "en": "mismatch negativity (MMN)"
+    }
+   },
+   {
+    "id": "p300",
+    "name": {
+     "ru": "P300",
+     "en": "P300"
+    }
+   },
+   {
+    "id": null,
+    "name": {
+     "ru": "мощность диапазонов",
+     "en": "band power"
+    }
+   }
+  ],
+  "measure_ids": [
+   "mmn",
+   "p300"
+  ],
+  "findings": [
+   {
+    "ru": "P300 меньше и позже, сильнее всего в слуховом задании.",
+    "en": "P300 is smaller and later, most of all in the auditory task.",
+    "refs": [
+     "jeon2003"
+    ]
+   },
+   {
+    "ru": "Снижение MMN описано в 101 выборке; оно почти не зависит от длительности болезни.",
+    "en": "MMN reduction is described in 101 samples and is largely unrelated to illness duration.",
+    "refs": [
+     "erickson2016"
+    ]
+   },
+   {
+    "ru": "Подавление P50 изменено при шизофрении (115 исследований) и биполярном расстройстве (16).",
+    "en": "P50 gating is altered in schizophrenia (115 studies) and bipolar disorder (16).",
+    "refs": [
+     "atagun2020"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "MMN не связана с тяжестью симптомов.",
+    "en": "MMN is not related to symptom severity.",
+    "refs": [
+     "erickson2017"
+    ]
+   },
+   {
+    "ru": "Сходные изменения P300 и MMN есть при биполярном расстройстве и депрессии, поэтому они неспецифичны (687 исследований).",
+    "en": "Similar P300 and MMN changes occur in bipolar disorder and depression, so they are not specific (687 studies).",
+    "refs": [
+     "lu2025"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы с точной отметкой стимулов",
+   "en": "Laboratory systems with precise stimulus markers"
+  },
+  "electrodes": [
+   "Fz",
+   "FCz",
+   "Cz",
+   "Pz"
+  ],
+  "min_fs": 250,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "Сами ответы MMN и P300 записываются; групповые различия к одному человеку не применимы.",
+    "en": "The MMN and P300 responses can be recorded; group differences do not apply to one person."
+   }
+  },
+  "methods": {
+   "ru": "Пассивный и активный ряд тонов с редкими отклонениями.",
+   "en": "Passive and active tone sequences with rare deviants."
+  },
+  "refs": [
+   "jeon2003",
+   "erickson2016",
+   "atagun2020",
+   "erickson2017",
+   "lu2025"
+  ]
+ },
+ {
+  "id": "dyslexia",
+  "title": {
+   "ru": "Дислексия",
+   "en": "Dyslexia"
+  },
+  "measures": [
+   {
+    "id": "mmn",
+    "name": {
+     "ru": "негативность рассогласования (MMN)",
+     "en": "mismatch negativity (MMN)"
+    }
+   }
+  ],
+  "measure_ids": [
+   "mmn"
+  ],
+  "findings": [
+   {
+    "ru": "MMN на звуки речи меньше у детей (d = 0,30) и взрослых (d = 0,49), на неречевые звуки у взрослых (d = 0,41): 25 публикаций.",
+    "en": "MMN to speech sounds is smaller in children (d = 0.30) and adults (d = 0.49), and to non-speech sounds in adults (d = 0.41): 25 publications.",
+    "refs": [
+     "gu2020"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Для неречевых звуков у детей подходящих исследований мало.",
+    "en": "Few suitable studies tested non-speech sounds in children.",
+    "refs": [
+     "gu2020"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы с точной отметкой стимулов",
+   "en": "Laboratory systems with precise stimulus markers"
+  },
+  "electrodes": [
+   "Fz",
+   "FCz",
+   "Cz"
+  ],
+  "min_fs": 250,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "MMN на Fz доступна; нужны выверенные речевые стимулы и время звука.",
+    "en": "MMN at Fz is available; it needs controlled speech stimuli and verified sound timing."
+   }
+  },
+  "methods": {
+   "ru": "Пассивный ряд слогов с редкой заменой фонемы.",
+   "en": "Passive syllable sequence with a rare phoneme change."
+  },
+  "refs": [
+   "gu2020"
+  ]
+ },
+ {
+  "id": "insomnia",
+  "title": {
+   "ru": "Бессонница",
+   "en": "Insomnia"
+  },
+  "measures": [
+   {
+    "id": null,
+    "name": {
+     "ru": "мощность диапазонов",
+     "en": "band power"
+    }
+   }
+  ],
+  "measure_ids": [],
+  "findings": [
+   {
+    "ru": "Бета выше и в бодрствовании, и во сне; в бодрствовании выше также тета и гамма: 24 исследования, 977 человек.",
+    "en": "Beta is higher in both wakefulness and sleep; theta and gamma are also higher in wakefulness: 24 studies, 977 people.",
+    "refs": [
+     "zhao2021"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Прибавка беты иногда захватывает соседние диапазоны.",
+    "en": "The beta increase sometimes extends into neighboring bands.",
+    "refs": [
+     "zhao2021"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Полисомнография",
+   "en": "Polysomnography"
+  },
+  "electrodes": [
+   "F3",
+   "F4",
+   "C3",
+   "C4",
+   "O1",
+   "O2"
+  ],
+  "min_fs": 128,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "Бета перед сном доступна. Четыре часа записи с платы не проверены, стадии сна без ЭОГ и ЭМГ не размечаются.",
+    "en": "Beta before sleep is available. Four-hour recordings from the board are untested and sleep staging needs EOG and EMG."
+   }
+  },
+  "methods": {
+   "ru": "Покой вечером в одни и те же часы, контроль мышц.",
+   "en": "Evening rest at the same hours, with muscle control."
+  },
+  "refs": [
+   "zhao2021",
+   "kemp2013_sleepedfx"
+  ]
+ },
+ {
+  "id": "migraine",
+  "title": {
+   "ru": "Мигрень и привыкание",
+   "en": "Migraine and habituation"
+  },
+  "measures": [
+   {
+    "id": "n1p2",
+    "name": {
+     "ru": "слуховые N1 и P2",
+     "en": "auditory N1 and P2"
+    }
+   }
+  ],
+  "measure_ids": [
+   "n1p2"
+  ],
+  "findings": [
+   {
+    "ru": "Между приступами ответы на повторы ослабевают меньше; обзор 55 исследований нашёл это для всех видов вызванных потенциалов.",
+    "en": "Between attacks responses to repetition decline less; a review of 55 studies found this for all evoked potential types.",
+    "refs": [
+     "ulutas2025",
+     "coppola2009"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Это обзоры без общего размера эффекта; механизм не установлен.",
+    "en": "These are reviews without a pooled effect size; the mechanism is not established.",
+    "refs": [
+     "ulutas2025",
+     "coppola2009"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы с точной отметкой стимулов",
+   "en": "Laboratory systems with precise stimulus markers"
+  },
+  "electrodes": [
+   "Oz",
+   "O1",
+   "O2",
+   "Cz",
+   "Fz"
+  ],
+  "min_fs": 250,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "Привыкание слухового ответа доступно. Классический зрительный вариант использует частую смену узора, она в студии закрыта.",
+    "en": "Auditory habituation is available. The classic visual version uses rapid pattern reversal, which is blocked in the studio."
+   }
+  },
+  "methods": {
+   "ru": "Амплитуда по последовательным блокам повторов.",
+   "en": "Amplitude over successive repetition blocks."
+  },
+  "refs": [
+   "ulutas2025",
+   "coppola2009"
+  ]
+ },
+ {
+  "id": "dementia",
+  "title": {
+   "ru": "Деменция",
+   "en": "Dementia"
+  },
+  "measures": [
+   {
+    "id": "alpha_reactivity",
+    "name": {
+     "ru": "реакция альфы на открывание глаз",
+     "en": "alpha reactivity to eye opening"
+    }
+   },
+   {
+    "id": null,
+    "name": {
+     "ru": "мощность диапазонов",
+     "en": "band power"
+    }
+   },
+   {
+    "id": "wpli",
+    "name": {
+     "ru": "фазовая связность wPLI",
+     "en": "wPLI phase connectivity"
+    }
+   },
+   {
+    "id": "lzc",
+    "name": {
+     "ru": "сложность Лемпеля — Зива",
+     "en": "Lempel-Ziv complexity"
+    }
+   }
+  ],
+  "measure_ids": [
+   "alpha_reactivity",
+   "wpli",
+   "lzc"
+  ],
+  "findings": [
+   {
+    "ru": "Реакция альфы на открывание глаз снижена при болезни Альцгеймера (21 человек) и сильнее при деменции с тельцами Леви (41) по сравнению с 40 людьми контроля.",
+    "en": "Alpha reactivity to eye opening is reduced in Alzheimer's disease (21 people) and more so in Lewy body dementia (41) compared with 40 controls.",
+    "refs": [
+     "schumacher2020"
+    ]
+   },
+   {
+    "ru": "При болезни Альцгеймера тета выше, её связность ниже.",
+    "en": "In Alzheimer's disease theta is higher and its connectivity lower.",
+    "refs": [
+     "chetty2024"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Сложность и энтропия после поправки на число электродов не различались.",
+    "en": "Complexity and entropy did not differ after correction for multiple electrodes.",
+    "refs": [
+     "chetty2024"
+    ]
+   },
+   {
+    "ru": "Нейросети, обученные на отрезках тех же людей, сильно завышают точность; так сделано большинство работ.",
+    "en": "Networks trained on segments from the same people greatly overestimate accuracy; most papers do this.",
+    "refs": [
+     "brookshire2024"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы, запись покоя с открытыми и закрытыми глазами",
+   "en": "Laboratory systems, rest with eyes open and closed"
+  },
+  "electrodes": [
+   "Fz",
+   "Cz",
+   "Pz",
+   "O1",
+   "Oz",
+   "O2"
+  ],
+  "min_fs": 128,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "Реакцию альфы измерить можно. Данные о группах пациентов ничего не говорят об одном человеке.",
+    "en": "Alpha reactivity can be measured. Patient group data say nothing about one person."
+   }
+  },
+  "methods": {
+   "ru": "Покой с открытыми и закрытыми глазами, относительная мощность затылочной альфы.",
+   "en": "Rest with eyes open and closed, relative occipital alpha power."
+  },
+  "refs": [
+   "schumacher2020",
+   "chetty2024",
+   "brookshire2024",
+   "cassani2018"
+  ]
+ },
+ {
+  "id": "ageing",
+  "title": {
+   "ru": "Возраст",
+   "en": "Aging"
+  },
+  "measures": [
+   {
+    "id": "iaf",
+    "name": {
+     "ru": "индивидуальная частота альфы",
+     "en": "individual alpha frequency"
+    }
+   },
+   {
+    "id": "aperiodic",
+    "name": {
+     "ru": "апериодический наклон спектра",
+     "en": "aperiodic spectral exponent"
+    }
+   },
+   {
+    "id": "p300",
+    "name": {
+     "ru": "P300",
+     "en": "P300"
+    }
+   }
+  ],
+  "measure_ids": [
+   "iaf",
+   "aperiodic",
+   "p300"
+  ],
+  "findings": [
+   {
+    "ru": "С возрастом альфа медленнее, а спектр более пологий; после поправки на фон мощность пика альфы не различалась (85 молодых, 92 пожилых).",
+    "en": "With age alpha slows and the spectrum flattens; after background correction alpha peak power did not differ (85 younger, 92 older adults).",
+    "refs": [
+     "merkin2023"
+    ]
+   },
+   {
+    "ru": "P300 растёт до юности, затем ослабевает: 75 исследований и независимая выборка 1572 человека.",
+    "en": "P300 grows until adolescence and then declines: 75 studies and an independent sample of 1,572 people.",
+    "refs": [
+     "vandinteren2014"
+    ]
+   },
+   {
+    "ru": "Спектральная мощность и пик альфы хорошо повторяются при повторной записи (95 молодых и 93 пожилых).",
+    "en": "Spectral power and the alpha peak are reliable on retest (95 younger and 93 older adults).",
+    "refs": [
+     "popov2023"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Связь тета/бета с возрастом полностью объяснялась апериодическим наклоном (268 человек).",
+    "en": "The link between theta/beta and age was fully explained by the aperiodic exponent (268 people).",
+    "refs": [
+     "finley2022"
+    ]
+   },
+   {
+    "ru": "Для микросостояний и связности устойчивость подтвердилась лишь частично.",
+    "en": "Reliability was only partly confirmed for microstates and connectivity.",
+    "refs": [
+     "popov2023"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы, запись покоя с открытыми и закрытыми глазами",
+   "en": "Laboratory systems, rest with eyes open and closed"
+  },
+  "electrodes": [
+   "Fz",
+   "Cz",
+   "Pz",
+   "O1",
+   "Oz",
+   "O2"
+  ],
+  "min_fs": 128,
+  "feasibility": {
+   "level": "yes",
+   "why": {
+    "ru": "Пик альфы и наклон спектра измеряются на затылке и повторяются от записи к записи.",
+    "en": "The alpha peak and spectral slope are measured over the occiput and repeat across recordings."
+   }
+  },
+  "methods": {
+   "ru": "Покой с закрытыми глазами, пик над апериодическим фоном.",
+   "en": "Eyes-closed rest, peak above the aperiodic background."
+  },
+  "refs": [
+   "merkin2023",
+   "vandinteren2014",
+   "popov2023",
+   "finley2022",
+   "donoghue2020",
+   "barry2007"
+  ]
+ },
+ {
+  "id": "meditation",
+  "title": {
+   "ru": "Медитация осознанности",
+   "en": "Mindfulness meditation"
+  },
+  "measures": [
+   {
+    "id": null,
+    "name": {
+     "ru": "мощность диапазонов",
+     "en": "band power"
+    }
+   },
+   {
+    "id": "frontal_theta",
+    "name": {
+     "ru": "лобная срединная тета",
+     "en": "frontal midline theta"
+    }
+   }
+  ],
+  "measure_ids": [
+   "frontal_theta"
+  ],
+  "findings": [
+   {
+    "ru": "Альфа и тета в среднем выше, чем в покое: обзор 56 работ, 1715 человек.",
+    "en": "Alpha and theta are higher than at rest on average: a review of 56 papers, 1,715 people.",
+    "refs": [
+     "lomas2015"
+    ]
+   }
+  ],
+  "replication": [
+   {
+    "ru": "Исходные работы расходятся: сообщали и рост, и снижение, и отсутствие различий.",
+    "en": "The original papers disagree: increases, decreases and no differences were all reported.",
+    "refs": [
+     "lomas2015"
+    ]
+   }
+  ],
+  "equipment": {
+   "ru": "Лабораторные системы, запись покоя с открытыми и закрытыми глазами",
+   "en": "Laboratory systems, rest with eyes open and closed"
+  },
+  "electrodes": [
+   "Fz",
+   "Cz",
+   "Pz",
+   "O1",
+   "O2"
+  ],
+  "min_fs": 128,
+  "feasibility": {
+   "level": "partly",
+   "why": {
+    "ru": "Сравнение с покоем внутри человека доступно; закрытые глаза и дремота дают похожий рост альфы и теты.",
+    "en": "Comparison with rest within a person is available; closed eyes and drowsiness cause a similar rise in alpha and theta."
+   }
+  },
+  "methods": {
+   "ru": "Покой и практика при одинаковом положении глаз, оценка сонливости.",
+   "en": "Rest and practice with the same eye state, sleepiness rating."
+  },
+  "refs": [
+   "lomas2015"
+  ]
+ }
+]

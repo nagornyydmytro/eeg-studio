@@ -1,0 +1,6 @@
+# Необязательные библиотеки для других устройств. Без них студия работает с NPG Lite и файлами. Optional libraries for other devices.
+# Установка / install: pip install -r requirements-hardware.txt
+# Проверено 27.12.2026 на Windows 11, Python 3.12: python scripts/check_hardware_optional.py
+pylsl==1.20.1      # MIT; liblsl внутри пакета, MIT. Lab Streaming Layer
+brainflow==5.24.0  # MIT. OpenBCI, Muse и другие; часть плат использует закрытые библиотеки производителей из состава пакета
+pyserial==3.5      # BSD-3-Clause. Платы с прошивкой Chords по USB

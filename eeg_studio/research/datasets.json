@@ -1,0 +1,834 @@
+[
+ {
+  "id": "eegmmidb",
+  "name": "EEG Motor Movement/Imagery Dataset",
+  "ref": "schalk2009_eegmmidb",
+  "source": "PhysioNet",
+  "url": "https://physionet.org/content/eegmmidb/1.0.0/",
+  "doi": "10.13026/C28G6P",
+  "population": {
+   "ru": "Добровольцы, состояние здоровья не описано",
+   "en": "Volunteers, health status not described"
+  },
+  "n": 109,
+  "age": null,
+  "device": "BCI2000",
+  "electrodes": 64,
+  "reference": null,
+  "fs": 160,
+  "protocol": {
+   "ru": "Минута покоя с открытыми и минута с закрытыми глазами, движения и воображение движений",
+   "en": "One minute of rest with eyes open and one with eyes closed, movement and motor imagery"
+  },
+  "measure_ids": [
+   "alpha_reactivity",
+   "iaf",
+   "aperiodic",
+   "mu_erd"
+  ],
+  "license": "ODC-BY 1.0",
+  "size_mb": 3482,
+  "limits": {
+   "ru": "Возраст, пол и референт на странице не указаны; по одной минуте на условие.",
+   "en": "Age, sex and reference are not given on the page; one minute per condition."
+  },
+  "comparability": {
+   "level": "partly",
+   "why": {
+    "ru": "Используется в отчёте для относительных показателей альфы на тех же электродах.",
+    "en": "Used in the report for relative alpha measures at the same electrodes."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ds003775",
+  "name": "SRM Resting-state EEG",
+  "ref": "hatlestad2022",
+  "source": "OpenNeuro",
+  "url": "https://openneuro.org/datasets/ds003775",
+  "doi": "10.18112/openneuro.ds003775.v1.2.1",
+  "population": {
+   "ru": "Здоровые взрослые",
+   "en": "Healthy adults"
+  },
+  "n": 111,
+  "age": [
+   17,
+   71
+  ],
+  "device": "BioSemi",
+  "electrodes": 64,
+  "reference": "average",
+  "fs": 1024,
+  "protocol": {
+   "ru": "Четыре минуты с закрытыми глазами; у 42 человек вторая запись через 2–3 месяца",
+   "en": "Four minutes with eyes closed; 42 people have a second recording after 2-3 months"
+  },
+  "measure_ids": [
+   "iaf",
+   "aperiodic",
+   "lzc",
+   "wpli"
+  ],
+  "license": "CC0",
+  "size_mb": 4816,
+  "limits": {
+   "ru": "Нет записи с открытыми глазами; в файлах указан средний референт.",
+   "en": "No eyes-open recording; files list an average reference."
+  },
+  "comparability": {
+   "level": "partly",
+   "why": {
+    "ru": "Подходит для пика альфы и наклона спектра после пересчёта референта.",
+    "en": "Suitable for the alpha peak and spectral slope after re-referencing."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ds004148",
+  "name": "Test-retest resting and cognitive state EEG",
+  "ref": "wang2022",
+  "source": "OpenNeuro",
+  "url": "https://openneuro.org/datasets/ds004148",
+  "doi": "10.18112/openneuro.ds004148.v1.0.1",
+  "population": {
+   "ru": "Молодые взрослые",
+   "en": "Young adults"
+  },
+  "n": 60,
+  "age": [
+   18,
+   28
+  ],
+  "device": "Brain Products",
+  "electrodes": 64,
+  "reference": "FCz",
+  "fs": 500,
+  "protocol": {
+   "ru": "По пять минут с открытыми и закрытыми глазами, память, музыка, счёт; три сеанса",
+   "en": "Five minutes each with eyes open and closed, memory, music, subtraction; three sessions"
+  },
+  "measure_ids": [
+   "alpha_reactivity",
+   "iaf",
+   "aperiodic",
+   "frontal_theta",
+   "lzc",
+   "wpli"
+  ],
+  "license": "CC0",
+  "size_mb": 32937,
+  "limits": {
+   "ru": "Референт FCz: перед сравнением нужен пересчёт. Узкий возраст.",
+   "en": "FCz reference: re-referencing is needed first. Narrow age range."
+  },
+  "comparability": {
+   "level": "yes",
+   "why": {
+    "ru": "Та же частота 500 Гц, оба условия покоя и повторные сеансы.",
+    "en": "Same 500 Hz rate, both rest conditions and repeated sessions."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ds005385",
+  "name": "Resting-state EEG, adult lifespan, 5-year follow-up",
+  "ref": "ds005385",
+  "source": "OpenNeuro",
+  "url": "https://openneuro.org/datasets/ds005385",
+  "doi": "10.18112/openneuro.ds005385.v1.0.3",
+  "population": {
+   "ru": "Взрослые разного возраста",
+   "en": "Adults across the lifespan"
+  },
+  "n": 608,
+  "age": [
+   20,
+   70
+  ],
+  "device": "Brain Products BrainAmp DC",
+  "electrodes": 64,
+  "reference": "FCz",
+  "fs": 1000,
+  "protocol": {
+   "ru": "По три минуты с открытыми и закрытыми глазами до и после двух часов заданий; повтор через пять лет",
+   "en": "Three minutes each with eyes open and closed before and after two hours of tasks; repeated after five years"
+  },
+  "measure_ids": [
+   "alpha_reactivity",
+   "iaf",
+   "aperiodic",
+   "lzc",
+   "wpli"
+  ],
+  "license": "CC0",
+  "size_mb": 79529,
+  "limits": {
+   "ru": "Референт FCz; большой объём.",
+   "en": "FCz reference; large download."
+  },
+  "comparability": {
+   "level": "yes",
+   "why": {
+    "ru": "Самая большая взрослая выборка списка с обоими условиями покоя и известным возрастом.",
+    "en": "The largest adult sample in the list with both rest conditions and known age."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "lemon",
+  "name": "MPI Leipzig Mind-Brain-Body (LEMON)",
+  "ref": "babayan2019",
+  "source": "INDI / MPI",
+  "url": "https://doi.org/10.1038/sdata.2018.308",
+  "doi": "10.1038/sdata.2018.308",
+  "population": {
+   "ru": "Здоровые, молодая и пожилая группы",
+   "en": "Healthy, a younger and an older group"
+  },
+  "n": 227,
+  "age": [
+   20,
+   77
+  ],
+  "device": "BrainAmp MR plus",
+  "electrodes": 62,
+  "reference": "FCz",
+  "fs": 2500,
+  "protocol": {
+   "ru": "16 блоков по минуте: 8 с закрытыми и 8 с открытыми глазами",
+   "en": "16 one-minute blocks: 8 eyes closed and 8 eyes open"
+  },
+  "measure_ids": [
+   "alpha_reactivity",
+   "iaf",
+   "aperiodic",
+   "lzc",
+   "wpli"
+  ],
+  "license": null,
+  "size_mb": null,
+  "limits": {
+   "ru": "Возраст дан группами 20–35 и 59–77 лет; лицензию на странице данных проверить не удалось.",
+   "en": "Age is given as groups 20-35 and 59-77; the license could not be checked on the data page."
+  },
+  "comparability": {
+   "level": "yes",
+   "why": {
+    "ru": "Чередование условий ближе всего к протоколу студии.",
+    "en": "Alternating conditions are the closest to the studio protocol."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "alpha_waves",
+  "name": "EEG Alpha Waves dataset",
+  "ref": "cattan2018",
+  "source": "Zenodo",
+  "url": "https://zenodo.org/records/2348892",
+  "doi": "10.5281/zenodo.2348892",
+  "population": {
+   "ru": "Добровольцы",
+   "en": "Volunteers"
+  },
+  "n": 20,
+  "age": [
+   19,
+   44
+  ],
+  "device": "g.tec g.USBamp",
+  "electrodes": 16,
+  "reference": {
+   "ru": "мочка правого уха",
+   "en": "right earlobe"
+  },
+  "fs": 512,
+  "protocol": {
+   "ru": "Десять блоков по 10 секунд, глаза открыты и закрыты по очереди",
+   "en": "Ten 10-second blocks alternating eyes open and closed"
+  },
+  "measure_ids": [
+   "alpha_reactivity"
+  ],
+  "license": "CC-BY 4.0",
+  "size_mb": 105,
+  "limits": {
+   "ru": "Выборка мала для распределения; блоки короткие.",
+   "en": "The sample is small for a distribution; blocks are short."
+  },
+  "comparability": {
+   "level": "yes",
+   "why": {
+    "ru": "Ушной референт и 512 Гц почти совпадают с платой.",
+    "en": "The ear reference and 512 Hz nearly match the board."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "erp_core",
+  "name": "ERP CORE",
+  "ref": "kappenman2021",
+  "source": "OSF",
+  "url": "https://osf.io/thsqg/",
+  "doi": "10.1016/j.neuroimage.2020.117465",
+  "population": {
+   "ru": "Нейротипичные молодые взрослые",
+   "en": "Neurotypical young adults"
+  },
+  "n": 40,
+  "age": null,
+  "device": null,
+  "electrodes": null,
+  "reference": null,
+  "fs": null,
+  "protocol": {
+   "ru": "Шесть заданий для N170, MMN, N2pc, N400, P3, LRP и ERN",
+   "en": "Tasks for N170, MMN, N2pc, N400, P3, LRP and ERN"
+  },
+  "measure_ids": [
+   "mmn",
+   "p300",
+   "ern"
+  ],
+  "license": "CC-BY 4.0",
+  "size_mb": null,
+  "limits": {
+   "ru": "Время стимулов платы аппаратно не проверено; прибор и частота на странице проекта не указаны.",
+   "en": "The board's stimulus timing has no hardware check; device and rate are not stated on the project page."
+  },
+  "comparability": {
+   "level": "partly",
+   "why": {
+    "ru": "Готовые задания и сценарии расчёта для сверки методов.",
+    "en": "Ready tasks and analysis scripts for checking methods."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ds003061",
+  "name": "Auditory oddball",
+  "ref": "delorme2022_ds003061",
+  "source": "OpenNeuro",
+  "url": "https://openneuro.org/datasets/ds003061",
+  "doi": "10.18112/openneuro.ds003061.v1.1.2",
+  "population": {
+   "ru": "Взрослые добровольцы",
+   "en": "Adult volunteers"
+  },
+  "n": 13,
+  "age": [
+   24,
+   58
+  ],
+  "device": "BioSemi Active 2",
+  "electrodes": 64,
+  "reference": "CMS/DRL",
+  "fs": 256,
+  "protocol": {
+   "ru": "Редкие и частые тоны и шум, глаза закрыты, нажатие на цель",
+   "en": "Rare and frequent tones and noise, eyes closed, press on target"
+  },
+  "measure_ids": [
+   "p300",
+   "n1p2"
+  ],
+  "license": "CC0",
+  "size_mb": 2422,
+  "limits": {
+   "ru": "Мало людей; закрытые глаза усиливают альфу.",
+   "en": "Few people; closed eyes increase alpha."
+  },
+  "comparability": {
+   "level": "partly",
+   "why": {
+    "ru": "Подходит для проверки расчёта P300 на Pz.",
+    "en": "Suitable for checking P300 computation at Pz."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ds003474",
+  "name": "Probabilistic Selection and Depression",
+  "ref": "cavanagh2019",
+  "source": "OpenNeuro",
+  "url": "https://openneuro.org/datasets/ds003474",
+  "doi": "10.18112/openneuro.ds003474.v1.1.0",
+  "population": {
+   "ru": "Студенты с устойчиво низкими или высокими баллами опросника депрессии",
+   "en": "Students with reliably low or high depression questionnaire scores"
+  },
+  "n": 122,
+  "age": [
+   18,
+   24
+  ],
+  "device": "Neuroscan Synamps2",
+  "electrodes": 64,
+  "reference": {
+   "ru": "между Cz и CPz",
+   "en": "between Cz and CPz"
+  },
+  "fs": 500,
+  "protocol": {
+   "ru": "Обучение по вероятностной обратной связи",
+   "en": "Probabilistic feedback learning"
+  },
+  "measure_ids": [
+   "rewp",
+   "frontal_theta"
+  ],
+  "license": "CC0",
+  "size_mb": 17868,
+  "limits": {
+   "ru": "Возраст указан не для всех; часть каналов интерполирована авторами.",
+   "en": "Age is missing for some; some channels were interpolated by the authors."
+  },
+  "comparability": {
+   "level": "partly",
+   "why": {
+    "ru": "Годится для проверки расчёта RewP, но задание другое.",
+    "en": "Suitable for checking RewP computation, but the task differs."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ds005505",
+  "name": "Healthy Brain Network EEG, Release 1",
+  "ref": "ds005505_hbn",
+  "source": "OpenNeuro",
+  "url": "https://openneuro.org/datasets/ds005505",
+  "doi": "10.18112/openneuro.ds005505.v1.0.1",
+  "population": {
+   "ru": "Дети и подростки, набор по обращениям семей",
+   "en": "Children and adolescents, recruited through family concerns"
+  },
+  "n": 136,
+  "age": [
+   5.2,
+   21.7
+  ],
+  "device": null,
+  "electrodes": 129,
+  "reference": "Cz",
+  "fs": 500,
+  "protocol": {
+   "ru": "Покой, просмотр видео и задания",
+   "en": "Rest, video watching and tasks"
+  },
+  "measure_ids": [
+   "alpha_reactivity",
+   "iaf",
+   "aperiodic"
+  ],
+  "license": "CC-BY-SA 4.0",
+  "size_mb": 110709,
+  "limits": {
+   "ru": "Детский возраст; референт Cz делает канал Cz нулевым до пересчёта.",
+   "en": "Paediatric ages; the Cz reference leaves channel Cz empty until re-referencing."
+  },
+  "comparability": {
+   "level": "no",
+   "why": {
+    "ru": "Возраст участников студии другой.",
+    "en": "Studio participants are of a different age."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ds004504",
+  "name": "Alzheimer's disease, frontotemporal dementia, healthy",
+  "ref": "miltiadous2024_ds004504",
+  "source": "OpenNeuro",
+  "url": "https://openneuro.org/datasets/ds004504",
+  "doi": "10.18112/openneuro.ds004504.v1.0.8",
+  "population": {
+   "ru": "36 человек с болезнью Альцгеймера, 23 с лобно-височной деменцией, 29 здоровых",
+   "en": "36 people with Alzheimer's disease, 23 with frontotemporal dementia, 29 healthy"
+  },
+  "n": 88,
+  "age": [
+   44,
+   79
+  ],
+  "device": "Nihon Kohden EEG 2100",
+  "electrodes": 19,
+  "reference": "A1 A2",
+  "fs": 500,
+  "protocol": {
+   "ru": "Покой с закрытыми глазами",
+   "en": "Rest with eyes closed"
+  },
+  "measure_ids": [
+   "iaf",
+   "aperiodic",
+   "lzc",
+   "wpli"
+  ],
+  "license": "CC0",
+  "size_mb": 2830,
+  "limits": {
+   "ru": "Пациентская выборка; только 29 здоровых пожилых.",
+   "en": "Patient sample; only 29 healthy older adults."
+  },
+  "comparability": {
+   "level": "no",
+   "why": {
+    "ru": "Прибор близок к плате, но сравнивать участника с группами пациентов студия не будет.",
+    "en": "The setup is close to the board, but the studio does not compare a participant with patient groups."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ds002778",
+  "name": "UC San Diego Resting State, Parkinson's disease",
+  "ref": "rockhill2021_ds002778",
+  "source": "OpenNeuro",
+  "url": "https://openneuro.org/datasets/ds002778",
+  "doi": "10.18112/openneuro.ds002778.v1.0.5",
+  "population": {
+   "ru": "Люди с болезнью Паркинсона и контроль",
+   "en": "People with Parkinson's disease and controls"
+  },
+  "n": 31,
+  "age": [
+   47,
+   82
+  ],
+  "device": "BioSemi",
+  "electrodes": 40,
+  "reference": null,
+  "fs": 512,
+  "protocol": {
+   "ru": "Около трёх минут покоя",
+   "en": "About three minutes of rest"
+  },
+  "measure_ids": [
+   "aperiodic"
+  ],
+  "license": "CC0",
+  "size_mb": 571,
+  "limits": {
+   "ru": "Пациентская выборка, референт не указан.",
+   "en": "Patient sample, reference not given."
+  },
+  "comparability": {
+   "level": "no",
+   "why": {
+    "ru": "Мала и состоит из пациентов.",
+    "en": "Small and patient-based."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "modma",
+  "name": "MODMA",
+  "ref": "cai2022",
+  "source": "Lanzhou University",
+  "url": "https://doi.org/10.1038/s41597-022-01211-x",
+  "doi": "10.1038/s41597-022-01211-x",
+  "population": {
+   "ru": "Люди с депрессией и контроль",
+   "en": "People with depression and controls"
+  },
+  "n": 53,
+  "age": null,
+  "device": null,
+  "electrodes": 128,
+  "reference": null,
+  "fs": null,
+  "protocol": {
+   "ru": "Покой и задание с точкой; отдельно 55 человек с трёхэлектродным прибором",
+   "en": "Rest and a dot-probe task; separately 55 people with a three-electrode device"
+  },
+  "measure_ids": [
+   "faa",
+   "p300",
+   "aperiodic"
+  ],
+  "license": null,
+  "size_mb": null,
+  "limits": {
+   "ru": "Страница данных не открылась, условия доступа и лицензия не проверены.",
+   "en": "The data page did not open; access terms and license are unchecked."
+  },
+  "comparability": {
+   "level": "no",
+   "why": {
+    "ru": "Пациентская выборка с неподтверждёнными условиями доступа.",
+    "en": "Patient sample with unconfirmed access terms."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "tdbrain",
+  "name": "TDBRAIN",
+  "ref": "vandijk2022",
+  "source": "Brainclinics",
+  "url": "https://brainclinics.com/resources/",
+  "doi": "10.1038/s41597-022-01409-z",
+  "population": {
+   "ru": "Пациенты клиники с разными состояниями",
+   "en": "Clinic patients with various conditions"
+  },
+  "n": 1274,
+  "age": [
+   5,
+   89
+  ],
+  "device": null,
+  "electrodes": null,
+  "reference": null,
+  "fs": null,
+  "protocol": {
+   "ru": "Покой",
+   "en": "Rest"
+  },
+  "measure_ids": [
+   "alpha_reactivity",
+   "iaf",
+   "faa",
+   "tbr",
+   "aperiodic"
+  ],
+  "license": null,
+  "size_mb": 15000,
+  "limits": {
+   "ru": "Доступ через вход; лицензия и прибор на странице не указаны.",
+   "en": "Access requires sign-in; license and device are not stated on the page."
+  },
+  "comparability": {
+   "level": "no",
+   "why": {
+    "ru": "Клиническая выборка, для сравнения одного человека непригодна.",
+    "en": "A clinical sample, unsuitable for comparing one person."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "eegmat",
+  "name": "EEG During Mental Arithmetic Tasks",
+  "ref": "zyma2019",
+  "source": "PhysioNet",
+  "url": "https://physionet.org/content/eegmat/1.0.0/",
+  "doi": "10.13026/C2JQ1P",
+  "population": {
+   "ru": "Здоровые добровольцы",
+   "en": "Healthy volunteers"
+  },
+  "n": 36,
+  "age": null,
+  "device": "Neurocom",
+  "electrodes": 23,
+  "reference": {
+   "ru": "объединённые уши",
+   "en": "linked ears"
+  },
+  "fs": null,
+  "protocol": {
+   "ru": "Минута покоя и минута вычитания в уме",
+   "en": "One minute of rest and one minute of mental subtraction"
+  },
+  "measure_ids": [
+   "frontal_theta"
+  ],
+  "license": "ODC-BY 1.0",
+  "size_mb": 175,
+  "limits": {
+   "ru": "Сигнал уже очищен авторами; на странице указан фильтр верхних частот 30 Гц, что похоже на опечатку.",
+   "en": "The signal was already cleaned; the page states a 30 Hz high-pass filter, which looks like a typo."
+  },
+  "comparability": {
+   "level": "partly",
+   "why": {
+    "ru": "Ушной референт подходит, но неясная фильтрация не позволяет сравнивать тету.",
+    "en": "The ear reference fits, but the unclear filtering rules out comparing theta."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "driving",
+  "name": "Sustained-attention driving task",
+  "ref": "cao2019",
+  "source": "figshare",
+  "url": "https://doi.org/10.6084/m9.figshare.6427334.v5",
+  "doi": "10.6084/m9.figshare.6427334.v5",
+  "population": {
+   "ru": "Студенты и сотрудники университета",
+   "en": "University students and staff"
+  },
+  "n": 27,
+  "age": [
+   22,
+   28
+  ],
+  "device": "Neuroscan",
+  "electrodes": 32,
+  "reference": {
+   "ru": "сосцевидные отростки",
+   "en": "mastoids"
+  },
+  "fs": 500,
+  "protocol": {
+   "ru": "90 минут вождения в симуляторе, 62 сеанса",
+   "en": "90 minutes of simulated driving, 62 sessions"
+  },
+  "measure_ids": [
+   "frontal_theta",
+   "aperiodic"
+  ],
+  "license": null,
+  "size_mb": 19555,
+  "limits": {
+   "ru": "Лицензия в карточке файла не указана.",
+   "en": "No license is stated in the file record."
+  },
+  "comparability": {
+   "level": "partly",
+   "why": {
+    "ru": "Полезен для проверки показателей сонливости внутри человека.",
+    "en": "Useful for checking within-person drowsiness measures."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "sleep_edfx",
+  "name": "Sleep-EDF Expanded",
+  "ref": "kemp2013_sleepedfx",
+  "source": "PhysioNet",
+  "url": "https://physionet.org/content/sleep-edfx/1.0.0/",
+  "doi": "10.13026/C2X676",
+  "population": {
+   "ru": "Здоровые и люди с лёгкими трудностями засыпания",
+   "en": "Healthy people and people with mild difficulty falling asleep"
+  },
+  "n": null,
+  "age": [
+   25,
+   101
+  ],
+  "device": null,
+  "electrodes": 2,
+  "reference": {
+   "ru": "пары Fpz-Cz и Pz-Oz",
+   "en": "pairs Fpz-Cz and Pz-Oz"
+  },
+  "fs": 100,
+  "protocol": {
+   "ru": "197 ночных записей с разметкой стадий сна",
+   "en": "197 overnight recordings with sleep stage scoring"
+  },
+  "measure_ids": [
+   "aperiodic",
+   "lzc"
+  ],
+  "license": "ODC-BY 1.0",
+  "size_mb": 8294,
+  "limits": {
+   "ru": "Биполярные пары и 100 Гц; возраст указан для основной части записей.",
+   "en": "Bipolar pairs and 100 Hz; age is given for the main part of the recordings."
+  },
+  "comparability": {
+   "level": "no",
+   "why": {
+    "ru": "Другие отведения и другая задача.",
+    "en": "Different derivations and a different task."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "bnci2014_001",
+  "name": "BCI Competition IV 2a (MOABB BNCI2014_001)",
+  "ref": "tangermann2012",
+  "source": "MOABB",
+  "url": "http://moabb.neurotechx.com/docs/generated/moabb.datasets.BNCI2014_001.html",
+  "doi": "10.3389/fnins.2012.00055",
+  "population": {
+   "ru": "Добровольцы",
+   "en": "Volunteers"
+  },
+  "n": 9,
+  "age": null,
+  "device": null,
+  "electrodes": 22,
+  "reference": {
+   "ru": "левый сосцевидный отросток",
+   "en": "left mastoid"
+  },
+  "fs": 250,
+  "protocol": {
+   "ru": "Воображение левой и правой руки, стоп и языка, два дня",
+   "en": "Imagery of left and right hand, feet and tongue, two days"
+  },
+  "measure_ids": [
+   "mu_erd"
+  ],
+  "license": "CC-BY-ND 4.0",
+  "size_mb": null,
+  "limits": {
+   "ru": "Девять человек: распределение построить нельзя.",
+   "en": "Nine people: no distribution can be built."
+  },
+  "comparability": {
+   "level": "partly",
+   "why": {
+    "ru": "Используется для проверки методов воображения движений.",
+    "en": "Used for checking motor imagery methods."
+   }
+  },
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ds003626",
+  "name": "Inner Speech",
+  "ref": "nieto2022",
+  "source": "OpenNeuro",
+  "url": "https://openneuro.org/datasets/ds003626",
+  "doi": "10.18112/openneuro.ds003626.v2.1.2",
+  "population": {
+   "ru": "Здоровые, родной язык испанский",
+   "en": "Healthy native Spanish speakers"
+  },
+  "n": 10,
+  "age": null,
+  "device": "BioSemi",
+  "electrodes": 128,
+  "reference": null,
+  "fs": 1024,
+  "protocol": {
+   "ru": "Мысленное произнесение четырёх команд, три сеанса",
+   "en": "Inner speech of four commands, three sessions"
+  },
+  "measure_ids": [],
+  "license": "CC0",
+  "size_mb": 19625,
+  "limits": {
+   "ru": "Язык и плотность электродов другие.",
+   "en": "Different language and electrode density."
+  },
+  "comparability": {
+   "level": "no",
+   "why": {
+    "ru": "Сравнимых показателей студии нет.",
+    "en": "There are no comparable studio measures."
+   }
+  },
+  "checked": "2026-12-27"
+ }
+]

@@ -1,0 +1,34 @@
+name: Bug report
+description: Something does not work as described
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not attach recordings, reports or screenshots with data of real people. Report vulnerabilities as described in SECURITY.md, not here."
+  - type: textarea
+    id: what
+    attributes: {label: What happened, description: What you did, what you expected and what you saw.}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: Steps to reproduce, placeholder: "1. Open Signal\n2. ..."}
+    validations: {required: true}
+  - type: dropdown
+    id: source
+    attributes: {label: Signal source, options: [Simulator, NPG Lite Beast, Other board, File or replay, Not related]}
+    validations: {required: true}
+  - type: input
+    id: version
+    attributes: {label: Version and Windows build, placeholder: "0.1.0, Windows 11 24H2"}
+    validations: {required: true}
+  - type: dropdown
+    id: install
+    attributes: {label: Installed with, options: [Installer, Source code]}
+  - type: textarea
+    id: log
+    attributes: {label: Log lines, description: "From server.log in the data folder. Remove names first.", render: text}
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options: [{label: This report contains no recordings or names of people., required: true}]

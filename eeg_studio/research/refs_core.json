@@ -1,0 +1,38 @@
+{
+  "pfurtscheller1999": {
+    "authors": "Pfurtscheller G, Lopes da Silva FH",
+    "year": 1999,
+    "title": "Event-related EEG/MEG synchronization and desynchronization: basic principles",
+    "journal": "Clinical Neurophysiology",
+    "doi": "10.1016/S1388-2457(99)00141-8",
+    "pmid": "10576479",
+    "url": "https://doi.org/10.1016/S1388-2457(99)00141-8",
+    "kind": "review",
+    "verified": "2026-12-27",
+    "verified_by": "Crossref DOI and PubMed esearch"
+  },
+  "klimesch1999": {
+    "authors": "Klimesch W",
+    "year": 1999,
+    "title": "EEG alpha and theta oscillations reflect cognitive and memory performance: a review and analysis",
+    "journal": "Brain Research Reviews",
+    "doi": "10.1016/S0165-0173(98)00056-3",
+    "pmid": "10209231",
+    "url": "https://doi.org/10.1016/S0165-0173(98)00056-3",
+    "kind": "review",
+    "verified": "2026-12-27",
+    "verified_by": "Crossref DOI and PubMed esearch"
+  },
+  "lotte2013": {
+    "authors": "Lotte F, Larrue F, Mühl C",
+    "year": 2013,
+    "title": "Flaws in current human training protocols for spontaneous Brain-Computer Interfaces: lessons learned from instructional design",
+    "journal": "Frontiers in Human Neuroscience",
+    "doi": "10.3389/fnhum.2013.00568",
+    "pmid": "24062669",
+    "url": "https://doi.org/10.3389/fnhum.2013.00568",
+    "kind": "review",
+    "verified": "2026-12-27",
+    "verified_by": "Crossref DOI and PubMed esearch"
+  }
+}

@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="eeg-token" content="__TOKEN__">
+<title>EEG Studio</title>
+<link rel="icon" href="/static/eeg-studio.ico">
+<link rel="stylesheet" href="/static/css/app.css">
+<link rel="stylesheet" href="/static/css/viz.css">
+</head>
+<body>
+<div id="demoBar" class="demo-bar hidden"><span>Демонстрация: синтетические данные, не измерения человека</span><span class="demo-acts"><button class="lnk" data-demo="exit">Выйти</button><button class="lnk" data-demo="remove">Удалить демонстрацию</button></span></div>
+<div class="app">
+  <nav class="rail" aria-label="Разделы">
+    <div class="logo" title="EEG Studio"><svg viewBox="0 0 32 32" width="30" height="30"><path d="M2 17c3 0 3-9 6-9s3 16 6 16 3-12 6-12 3 5 6 5h4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <button class="nav" data-view="home" data-sect="home"><svg class="ic"><use href="#i-home"/></svg><span>Главная</span></button>
+    <button class="nav" data-view="people" data-sect="people"><svg class="ic"><use href="#i-people"/></svg><span>Участники</span></button>
+    <button class="nav" data-view="signal" data-sect="signal"><svg class="ic"><use href="#i-wave"/></svg><span>Сигнал</span></button>
+    <button class="nav" data-view="experiments" data-sect="experiments"><svg class="ic"><use href="#i-flask"/></svg><span>Эксперименты</span></button>
+    <button class="nav" data-view="results" data-sect="results"><svg class="ic"><use href="#i-check"/></svg><span>Результаты</span></button>
+    <button class="nav" data-view="training" data-sect="training"><svg class="ic"><use href="#i-chip"/></svg><span>Модели</span></button>
+    <button class="nav" data-view="control" data-sect="control"><svg class="ic"><use href="#i-cursor"/></svg><span>Управление</span></button>
+    <button class="nav" data-view="hardware" data-sect="hardware"><svg class="ic"><use href="#i-gear"/></svg><span>Оборудование</span></button>
+    <div class="rail-end">
+      <button id="profileBtn" class="icon-btn profile-btn" title="Участник" aria-haspopup="true"><span id="profileInitial" translate="no">П</span></button>
+      <button id="voiceBtn" class="icon-btn" title="Голос" aria-haspopup="true"></button>
+      <button id="themeBtn" class="icon-btn" title="Светлая или тёмная тема" aria-label="Светлая или тёмная тема"><svg class="ic"><use href="#i-sun"/></svg></button>
+      <button id="langBtn" class="icon-btn" title="Язык" aria-label="Язык" translate="no"></button>
+      <div id="linkDot" class="dot off" role="img" title="Нет связи" aria-label="Нет связи"></div>
+    </div>
+  </nav>
+
+  <main class="main">
+    <!-- Разделы внутри раздела: стоят в заголовке открытого экрана (E.show в core.js); data-adv — расширенный режим -->
+    <nav id="sect" class="sect hidden" aria-label="Внутри раздела">
+      <button class="nav sub" data-view="experiments" data-sect="experiments">Каталог</button>
+      <button class="nav sub" data-view="neuro" data-sect="experiments">Нейрофидбэк</button>
+      <button class="nav sub" data-view="studies" data-sect="experiments" data-adv>Исследования</button>
+      <button class="nav sub" data-view="evidence" data-sect="experiments">Научная база</button>
+      <button class="nav sub" data-view="imagery" data-sect="experiments" data-adv>Образы</button>
+      <button class="nav sub" data-view="typing" data-sect="experiments" data-adv>Печать</button>
+      <button class="nav sub" data-view="lab" data-sect="experiments" data-adv>Лаборатория</button>
+      <button class="nav sub" data-view="results" data-sect="results">Отчёты</button>
+      <button class="nav sub" data-view="records" data-sect="results">Записи</button>
+      <button class="nav sub" data-view="explorer" data-sect="results" data-in="records">Исследователь</button>
+      <button class="nav sub" data-view="hardware" data-sect="hardware">Плата</button>
+      <button class="nav sub" data-view="hwsetup" data-sect="hardware">Первое подключение</button>
+      <button class="nav sub" data-view="hwcheck" data-sect="hardware">Проверка платы</button>
+      <button class="nav sub" data-view="settings" data-sect="hardware">Настройки</button>
+    </nav>
+    <!-- ===== Главная ===== -->
+    <section id="view-home" class="view">
+      <header class="bar"><div class="bar-l"><h1>Главная</h1></div><div class="bar-r" id="hmChips"></div></header>
+      <div id="hmSaved"></div>
+      <div id="hmBody" class="hm"></div>
+    </section>
+
+    <!-- ===== Участники ===== -->
+    <section id="view-people" class="view">
+      <header class="bar"><div class="bar-l"><h1>Участники</h1></div><div class="bar-r"><button id="ppNew" class="btn">Новый участник</button></div></header>
+      <div class="st-grid"><div id="ppList" class="st-list"></div><div id="ppDetail" class="st-detail"></div></div>
+    </section>
+
+    <!-- ===== Оборудование ===== -->
+    <section id="view-hardware" class="view">
+      <header class="bar"><div class="bar-l"><h1>Плата</h1></div><div class="bar-r" id="hwAct"></div></header>
+      <div id="hwBody" class="hw"></div>
+    </section>
+    <section id="view-hwsetup" class="view">
+      <header class="bar"><div class="bar-l"><h1>Первое подключение</h1></div><div class="bar-r" id="hsAct"></div></header>
+      <div id="hsBody" class="hw"></div>
+    </section>
+    <section id="view-hwcheck" class="view">
+      <header class="bar"><div class="bar-l"><h1>Проверка платы</h1></div><div class="bar-r" id="hcAct"></div></header>
+      <div id="hcBody" class="hw"></div>
+    </section>
+    <section id="view-settings" class="view">
+      <header class="bar"><div class="bar-l"><h1>Настройки</h1></div></header>
+      <div id="setBody" class="set"></div>
+    </section>
+
+    <!-- ===== Сигнал ===== -->
+    <section id="view-signal" class="view">
+      <header class="bar">
+        <div class="bar-l">
+          <h1>Сигнал</h1>
+          <button id="srcChip" class="chip" title="Откуда идёт сигнал"><span class="chip-dot sim"></span><span id="srcName">Симулятор</span></button>
+          <span id="lossChip" class="chip warn hidden">потери пакетов</span>
+        </div>
+        <div class="bar-r">
+          <div id="chToggles" class="ch-toggles"></div>
+          <label class="sel"><span>Время</span>
+            <select id="timeScale"><option value="2">2 с</option><option value="5">5 с</option><option value="10" selected>10 с</option><option value="20">20 с</option><option value="60">60 с</option></select></label>
+          <label class="sel"><span>Амплитуда</span>
+            <select id="ampScale"><option value="auto" selected>Авто</option><option value="common">Общая</option><option value="25">±25</option><option value="50">±50</option><option value="100">±100</option><option value="200">±200</option><option value="500">±500</option></select></label>
+          <button id="pauseBtn" class="btn ghost"><svg class="ic"><use href="#i-pause"/></svg><span>Пауза</span></button>
+          <button id="markBtn" class="btn ghost" title="Поставить метку"><svg class="ic"><use href="#i-flag"/></svg><span>Метка</span></button>
+          <button id="recBtn" class="btn rec"><svg class="ic"><use href="#i-rec"/></svg><span id="recLabel">Записать</span></button>
+          <button id="gearBtn" class="icon-btn" title="Настройки"><svg class="ic"><use href="#i-gear"/></svg></button>
+        </div>
+      </header>
+      <div class="signal-grid">
+        <div class="col-main">
+          <div class="panel scope-panel"><canvas id="scope" tabindex="0" role="img" aria-label="Живой сигнал. Колесо — масштаб времени, перетаскивание — назад, стрелки вверх и вниз — амплитуда"></canvas><button id="toLive" class="btn sm" hidden>К живому сигналу</button></div>
+          <div class="panel spec-panel"><div class="panel-t"><span id="specTitle">Спектрограмма</span><span class="mut" id="specCh"></span></div><canvas id="spectrogram" tabindex="0" role="img" aria-label="Живая спектрограмма выбранного канала"></canvas></div>
+        </div>
+        <div class="col-side">
+          <div class="panel head-panel"><div class="panel-t"><span>Электроды · 10–20</span><span class="mut" id="headHint">нажмите, чтобы изменить</span><select id="headMode" aria-label="Что показывает схема"><option value="">Контакт</option><option value="delta">Дельта</option><option value="theta">Тета</option><option value="alpha">Альфа</option><option value="beta">Бета</option><option value="gamma">Гамма</option><option value="3d">Объёмно</option></select></div><div id="head"></div></div>
+          <div class="panel psd-panel"><div class="panel-t"><span>Спектр мощности</span><span class="mut" id="psdUnit">log₁₀ мощности, Гц</span></div><canvas id="psd"></canvas></div>
+          <div class="panel band-panel hidden" id="bodyPanel"><div class="panel-t"><span id="blHead"></span><span class="mut" id="blCh"></span></div><div id="bodyLive"></div></div>
+          <div class="panel band-panel" id="bandPanel"><div class="panel-t"><span>Диапазоны</span><span class="mut">доля мощности</span></div><canvas id="bands"></canvas></div>
+        </div>
+      </div>
+      <aside id="drawer" class="drawer hidden"></aside>
+    </section>
+
+    <!-- ===== Исследования ===== -->
+    <section id="view-studies" class="view">
+      <header class="bar"><div class="bar-l"><h1>Исследования</h1></div><div class="bar-r"><div id="stTabs" class="tabs"></div></div></header>
+      <div class="st-grid">
+        <div id="stList" class="st-list"></div>
+        <div id="stDetail" class="st-detail"></div>
+      </div>
+    </section>
+
+    <!-- ===== Научная база ===== -->
+    <section id="view-evidence" class="view">
+      <header class="bar"><div class="bar-l"><h1>Научная база</h1></div><div class="bar-r"><div id="evTabs" class="tabs"></div></div></header>
+      <div id="evBody" class="res-body"></div>
+    </section>
+
+    <!-- ===== Печать (Neural Typing) ===== -->
+    <section id="view-typing" class="view">
+      <header class="bar"><div class="bar-l"><h1>Печать</h1></div><div class="bar-r"><div id="tyTabs" class="tabs"></div></div></header>
+      <div class="st-grid">
+        <div id="tyList" class="st-list"></div>
+        <div id="tyDetail" class="st-detail"></div>
+      </div>
+    </section>
+
+    <!-- ===== Лаборатория (P4–P7) ===== -->
+    <section id="view-lab" class="view">
+      <header class="bar"><div class="bar-l"><h1>Лаборатория</h1></div></header>
+      <div class="st-grid lab-grid">
+        <div id="labList" class="st-list"></div>
+        <div id="labDetail" class="st-detail"></div>
+      </div>
+    </section>
+
+    <!-- ===== Эксперименты ===== -->
+    <section id="view-experiments" class="view">
+      <header class="bar"><div class="bar-l"><h1>Эксперименты</h1></div><input id="expFind" class="find" type="search" placeholder="Найти опыт" aria-label="Найти опыт" autocomplete="off" spellcheck="false"><div class="bar-r"><div id="expTabs" class="tabs"></div></div></header>
+      <div id="expGrid" class="tile-grid"></div>
+    </section>
+
+    <!-- ===== Результаты ===== -->
+    <section id="view-results" class="view">
+      <header class="bar"><div class="bar-l"><h1>Результаты</h1></div><div class="bar-r"><div id="resTabs" class="tabs"></div></div></header>
+      <div id="resBody" class="res-body"></div>
+    </section>
+
+    <!-- ===== Записи ===== -->
+    <section id="view-records" class="view">
+      <header class="bar"><div class="bar-l"><h1>Записи</h1></div>
+        <div class="bar-r">
+          <label class="sel"><span>Тип</span><select id="recType"><option value="">Все</option></select></label>
+          <label class="sel"><span>Дата</span><select id="recDate"><option value="">Все</option><option value="1">Сегодня</option><option value="7">7 дней</option><option value="30">30 дней</option></select></label>
+          <label class="sel"><span>Источник</span><select id="recKind"><option value="">Все</option><option value="simulator">Симулятор</option><option value="device">Устройство</option><option value="dataset">Импорт</option></select></label>
+        </div></header>
+      <div class="rec-grid">
+        <div id="recList" class="rec-list"></div>
+        <div id="recView" class="rec-view"></div>
+      </div>
+    </section>
+
+    <!-- ===== Исследователь ===== -->
+    <section id="view-explorer" class="view">
+      <header class="bar"><div class="bar-l"><button class="btn ghost sm" id="exBack"><svg class="ic"><use href="#i-arrow-left"/></svg><span>К записям</span></button><h1>Исследователь</h1><span id="exSim" class="chip warn hidden">синтетика</span></div><div class="bar-r"><label class="sel"><span>Запись</span><select id="exPick"></select></label></div></header>
+      <div id="exBody" class="ex-body"></div>
+    </section>
+
+    <!-- ===== Обучение ===== -->
+    <section id="view-training" class="view">
+      <header class="bar"><div class="bar-l"><h1>Обучение и модели</h1></div></header>
+      <div class="train-grid">
+        <div class="train-left">
+          <div class="panel"><div class="panel-t"><span>Записи для обучения</span><span class="mut" id="trainHint"></span></div><div id="trainList" class="train-list"></div></div>
+          <button id="trainBtn" class="btn big"><svg class="ic"><use href="#i-chip"/></svg><span>Обучить</span></button>
+          <div id="trainProg" class="prog hidden"><div class="prog-bar"><i></i></div><div class="mut" id="trainMsg"></div></div>
+          <div class="panel"><div class="panel-t"><span>Сохранённые модели</span></div><div id="modelList" class="model-list"></div></div>
+        </div>
+        <div id="trainRes" class="train-res"></div>
+      </div>
+    </section>
+
+    <!-- ===== Мысленные образы ===== -->
+    <section id="view-imagery" class="view">
+      <header class="bar"><div class="bar-l"><h1>Образы</h1><span id="imSynth" class="chip warn hidden">синтетика</span></div>
+        <div class="bar-r"><div id="imTabs" class="tabs"><button class="tab on" data-t="live">Распознавание</button><button class="tab" data-t="check">Проверка</button><button class="tab" data-t="control">Контроль</button></div>
+        <label class="sel"><span>Модель</span><select id="imModel"><option value="">Не выбрана</option></select></label></div></header>
+      <div id="imBody" class="im-body"></div>
+    </section>
+
+    <!-- ===== Управление ===== -->
+    <!-- ===== Нейрофидбэк ===== -->
+    <section id="view-neuro" class="view">
+      <header class="bar"><div class="bar-l"><h1>Нейрофидбэк</h1></div></header>
+      <div id="nfBox" class="pg-grid"></div>
+    </section>
+
+    <section id="view-control" class="view">
+      <header class="bar"><div class="bar-l"><h1>Управление</h1><div class="tabs" id="ctlTabs"><button class="tab on" data-t="win">Действия</button><button class="tab" data-t="play">Полигон</button></div><span id="ctlBadge" class="chip">тестовый режим</span></div>
+        <div class="bar-r"><label class="sel"><span>Модель</span><select id="ctlModel"><option value="">Не выбрана</option></select></label>
+        <button id="killBtn" class="btn danger"><svg class="ic"><use href="#i-stop"/></svg><span>Стоп</span></button></div></header>
+      <div id="pgBox" class="pg-grid hidden"></div>
+      <div class="ctl-grid" id="ctlWin">
+        <div class="panel ctl-live">
+          <div class="panel-t"><span>Распознаётся сейчас</span><span class="mut" id="ctlMs"></span></div>
+          <div id="ctlTop" class="ctl-top">—</div>
+          <div id="ctlBars" class="ctl-bars"></div>
+        </div>
+        <div class="panel ctl-bind">
+          <div class="panel-t"><span>Привязки команд</span><span class="mut">назначаются без переобучения</span></div>
+          <div id="ctlBindings" class="bindings"></div>
+          <div class="ctl-mode">
+            <label class="switch"><input type="checkbox" id="testMode" checked><i></i><span>Тестовый режим: только показывать действия</span></label>
+            <label class="switch"><input type="checkbox" id="realMode"><i></i><span>Реальное управление Windows</span></label>
+            <div class="mut" id="realHint"></div>
+          </div>
+        </div>
+        <div class="panel ctl-log"><div class="panel-t"><span>Журнал</span><span class="mut" id="killHint"></span></div><div id="ctlLog" class="log"></div></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- Окно эксперимента -->
+<div id="expModal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Эксперимент"><div class="modal-card" id="expModalCard"></div></div>
+<div id="runOverlay" class="run hidden"></div>
+<div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+<div id="netBar" class="netbar hidden" role="alert"></div>
+<div id="confirmModal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Подтверждение"><div class="modal-card small" id="confirmCard"></div></div>
+
+<svg width="0" height="0" style="position:absolute"><defs id="sprite"></defs></svg>
+<script src="/static/js/icons.js"></script>
+<script src="/static/js/core.js"></script>
+<script src="/static/js/charts.js"></script>
+<script src="/static/js/viz/math.js"></script>
+<script src="/static/js/viz/draw.js"></script>
+<script src="/static/js/viz/figmath.js"></script>
+<script src="/static/js/viz/head3d.js"></script>
+<script src="/static/js/viz/figure.js"></script>
+<script src="/static/js/signal.js"></script>
+<script src="/static/js/viz/live.js"></script>
+<script src="/static/js/viz/results.js"></script>
+<script src="/static/js/viz/panels.js"></script>
+<script src="/static/js/viz/explorer.js"></script>
+<script src="/static/js/glyphs.js"></script>
+<script src="/static/js/stimuli.js"></script>
+<script src="/static/js/viz.js"></script>
+<script src="/static/js/viz/body.js"></script>
+<script src="/static/js/cues.js"></script>
+<script src="/static/js/figures.js"></script>
+<script src="/static/js/task.js"></script>
+<script src="/static/js/experiments.js"></script>
+<script src="/static/js/rating.js"></script>
+<script src="/static/js/quality.js"></script>
+<script src="/static/js/lamp.js"></script>
+<script src="/static/js/wizard.js"></script>
+<script src="/static/js/studies.js"></script>
+<script src="/static/js/evidence.js"></script>
+<script src="/static/js/typing.js"></script>
+<script src="/static/js/lab.js"></script>
+<script src="/static/js/records.js"></script>
+<script src="/static/js/diary.js"></script>
+<script src="/static/js/compare.js"></script>
+<script src="/static/js/results.js"></script>
+<script src="/static/js/training.js"></script>
+<script src="/static/js/imagery.js"></script>
+<script src="/static/js/control.js"></script>
+<script src="/static/js/playground.js"></script>
+<script src="/static/js/neurofeedback.js"></script>
+<script src="/static/js/profiles.js"></script>
+<script src="/static/js/service.js"></script>
+<script src="/static/js/hardware.js"></script>
+<script src="/static/js/hwsetup.js"></script>
+<script src="/static/js/hwcheck.js"></script>
+<script src="/static/js/demo.js"></script>
+<script src="/static/js/home.js"></script>
+<script src="/static/js/timesync.js"></script>
+<script src="/static/js/main.js"></script>
+</body>
+</html>

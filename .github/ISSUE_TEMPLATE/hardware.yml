@@ -1,0 +1,28 @@
+name: Hardware report
+description: Tell us how a board works with EEG Studio
+labels: [hardware]
+body:
+  - type: markdown
+    attributes:
+      value: "Wear electrodes only while the board runs on its own battery, with USB and the charger unplugged. Do not attach recordings."
+  - type: input
+    id: board
+    attributes: {label: Board, revision and firmware}
+    validations: {required: true}
+  - type: dropdown
+    id: link
+    attributes: {label: Connection, options: [Bluetooth, Lab Streaming Layer, BrainFlow, USB, File import]}
+    validations: {required: true}
+  - type: textarea
+    id: result
+    attributes: {label: What worked and what did not, description: "Channels, sampling rate, lost samples, duration."}
+    validations: {required: true}
+  - type: dropdown
+    id: person
+    attributes: {label: How it was tested, options: [Board alone, Signal generator, On a person]}
+    validations: {required: true}
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options: [{label: This report contains no recordings or names of people., required: true}]

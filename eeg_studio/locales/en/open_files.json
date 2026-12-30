@@ -1,0 +1,13 @@
+{
+ "источник {0}: нет проверенных полей {1}": "reference {0}: verified fields missing: {1}",
+ "Лобная область": "Frontal area",
+ "открыта демонстрация: выйдите из неё, чтобы подключить устройство": "the demo is open: leave it to connect a device",
+ "файл слишком большой для импорта": "the file is too large to import",
+ "meta.json: нужна частота 1–20000 Гц и по одному названию на каждый канал": "meta.json: a rate of 1–20000 Hz and one name per channel are required",
+ "Заводская программа NPG Lite": "NPG Lite factory program",
+ "Модель платы не подтверждена": "Board model not confirmed",
+ "Официальная сборка записывается только на NPG Lite, которую студия узнала по программе и ревизии микросхемы. Запись не начиналась": "The official build is written only to an NPG Lite that the studio recognised by its program and chip revision. Nothing was written",
+ "модель платы не подтверждена: официальную сборку на неё записывать нельзя": "the board model is not confirmed: the official build cannot be written to it",
+ "{0}, микросхема": "{0}, chip",
+ ". Студия не может убедиться, что это NPG Lite проверенной ревизии, поэтому записывать на неё не будет. Копия памяти сохранена. Обновить такую плату можно только средством производителя": ". The studio cannot make sure that this is an NPG Lite of a checked revision, so it will not write to it. A copy of the memory is saved. Only the manufacturer's tool can update such a board"
+}

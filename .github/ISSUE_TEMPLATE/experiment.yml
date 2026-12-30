@@ -1,0 +1,20 @@
+name: Experiment proposal or scientific correction
+description: Suggest a protocol, or point out a mistake in one
+labels: [science]
+body:
+  - type: textarea
+    id: idea
+    attributes: {label: Proposal or mistake, description: Name the experiment if it already exists.}
+    validations: {required: true}
+  - type: textarea
+    id: source
+    attributes: {label: Sources, description: DOI or PMID of published work.}
+    validations: {required: true}
+  - type: textarea
+    id: feasible
+    attributes: {label: Is it possible with six channels, description: "Positions, number of trials, likely confounds."}
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Scope
+      options: [{label: "It involves no flickering stimuli, diagnosis or norms.", required: true}]

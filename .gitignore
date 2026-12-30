@@ -1,0 +1,30 @@
+# local tooling
+.claude/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+# user data: never commit biosignals, models or secrets
+data/
+models/
+recordings/
+*.npz
+*.edf
+*.csv
+*.pkl
+*.joblib
+*.pt
+.env
+*.token
+.session_token
+# build / screenshots work files
+dist/
+*.log
+!tests/fixtures/*.csv
+# acceptance evidence (soak metrics / logs)
+!quality/soak/**/*.csv
+!quality/soak/**/*.log
+!quality/soak_run1/**/*.csv
+!quality/soak_run1/**/*.log
+.venv-ml/

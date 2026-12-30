@@ -1,0 +1,123 @@
+{
+ "pan1985_qrs": {
+  "authors": "Pan J, Tompkins WJ",
+  "year": 1985,
+  "title": "A Real-Time QRS Detection Algorithm",
+  "journal": "IEEE Transactions on Biomedical Engineering",
+  "doi": "10.1109/tbme.1985.325532",
+  "pmid": "3997178",
+  "url": "https://doi.org/10.1109/tbme.1985.325532",
+  "kind": "study",
+  "verified": "2026-12-28"
+ },
+ "taskforce1996_hrv": {
+  "authors": "Task Force of the European Society of Cardiology and the North American Society of Pacing and Electrophysiology",
+  "year": 1996,
+  "title": "Heart Rate Variability: Standards of Measurement, Physiological Interpretation, and Clinical Use",
+  "journal": "Circulation",
+  "doi": "10.1161/01.cir.93.5.1043",
+  "pmid": null,
+  "url": "https://doi.org/10.1161/01.cir.93.5.1043",
+  "kind": "guideline",
+  "verified": "2026-12-28"
+ },
+ "shaffer2017_hrv": {
+  "authors": "Shaffer F, Ginsberg JP",
+  "year": 2017,
+  "title": "An Overview of Heart Rate Variability Metrics and Norms",
+  "journal": "Frontiers in Public Health",
+  "doi": "10.3389/fpubh.2017.00258",
+  "pmid": "29034226",
+  "url": "https://doi.org/10.3389/fpubh.2017.00258",
+  "kind": "review",
+  "verified": "2026-12-28"
+ },
+ "billman2013_lfhf": {
+  "authors": "Billman GE",
+  "year": 2013,
+  "title": "The LF/HF ratio does not accurately measure cardiac sympatho-vagal balance",
+  "journal": "Frontiers in Physiology",
+  "doi": "10.3389/fphys.2013.00026",
+  "pmid": "23431279",
+  "url": "https://doi.org/10.3389/fphys.2013.00026",
+  "kind": "review",
+  "verified": "2026-12-28"
+ },
+ "deluca1997_emg": {
+  "authors": "De Luca CJ",
+  "year": 1997,
+  "title": "The Use of Surface Electromyography in Biomechanics",
+  "journal": "Journal of Applied Biomechanics",
+  "doi": "10.1123/jab.13.2.135",
+  "pmid": null,
+  "url": "https://doi.org/10.1123/jab.13.2.135",
+  "kind": "review",
+  "verified": "2026-12-28"
+ },
+ "hermens2000_seniam": {
+  "authors": "Hermens HJ, Freriks B, Disselhorst-Klug C et al.",
+  "year": 2000,
+  "title": "Development of recommendations for SEMG sensors and sensor placement procedures",
+  "journal": "Journal of Electromyography and Kinesiology",
+  "doi": "10.1016/s1050-6411(00)00027-4",
+  "pmid": "11018445",
+  "url": "https://doi.org/10.1016/s1050-6411(00)00027-4",
+  "kind": "guideline",
+  "verified": "2026-12-28"
+ },
+ "cifrek2009_fatigue": {
+  "authors": "Cifrek M, Medved V, Tonković S et al.",
+  "year": 2009,
+  "title": "Surface EMG based muscle fatigue evaluation in biomechanics",
+  "journal": "Clinical Biomechanics",
+  "doi": "10.1016/j.clinbiomech.2009.01.010",
+  "pmid": "19285766",
+  "url": "https://doi.org/10.1016/j.clinbiomech.2009.01.010",
+  "kind": "review",
+  "verified": "2026-12-28"
+ },
+ "farina2004_extraction": {
+  "authors": "Farina D, Merletti R, Enoka RM",
+  "year": 2004,
+  "title": "The extraction of neural strategies from the surface EMG",
+  "journal": "Journal of Applied Physiology",
+  "doi": "10.1152/japplphysiol.01070.2003",
+  "pmid": "15016793",
+  "url": "https://doi.org/10.1152/japplphysiol.01070.2003",
+  "kind": "review",
+  "verified": "2026-12-28"
+ },
+ "croft2000_ocular": {
+  "authors": "Croft RJ, Barry RJ",
+  "year": 2000,
+  "title": "Removal of ocular artifact from the EEG: a review",
+  "journal": "Neurophysiologie Clinique/Clinical Neurophysiology",
+  "doi": "10.1016/s0987-7053(00)00055-1",
+  "pmid": "10740792",
+  "url": "https://doi.org/10.1016/s0987-7053(00)00055-1",
+  "kind": "review",
+  "verified": "2026-12-28"
+ },
+ "bulling2011_eog": {
+  "authors": "Bulling A, Ward JA, Gellersen H et al.",
+  "year": 2011,
+  "title": "Eye Movement Analysis for Activity Recognition Using Electrooculography",
+  "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+  "doi": "10.1109/tpami.2010.86",
+  "pmid": "20421675",
+  "url": "https://doi.org/10.1109/tpami.2010.86",
+  "kind": "study",
+  "verified": "2026-12-28"
+ },
+ "vanderwerf2003_blink": {
+  "authors": "VanderWerf F, Brassinga P, Reits D et al.",
+  "year": 2003,
+  "title": "Eyelid Movements: Behavioral Studies of Blinking in Humans Under Different Stimulus Conditions",
+  "journal": "Journal of Neurophysiology",
+  "doi": "10.1152/jn.00557.2002",
+  "pmid": "12612018",
+  "url": "https://doi.org/10.1152/jn.00557.2002",
+  "kind": "study",
+  "verified": "2026-12-28"
+ }
+}

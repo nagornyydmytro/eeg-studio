@@ -1,0 +1,1263 @@
+{
+ "config": {
+  "voice_id": "af_heart",
+  "voice": "Kokoro Heart",
+  "model": "kokoro-82m-v1.0",
+  "settings": {
+   "speed": 1.0
+  },
+  "cue_settings": {
+   "speed": 0.85
+  },
+  "license": "Apache-2.0",
+  "engine": "kokoro-onnx"
+ },
+ "items": {
+  "024684fa2b38a14bc0f3": {
+   "say": "Shake your head gently.",
+   "kind": "cue",
+   "dur": 1.29,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "03765b6b661a4faa63a3": {
+   "say": "Keep your eyes open the whole time and look at the screen. When the voice says look, just look at the screen. When it says count, keep subtracting seven in your head from any number around three hundred. When it says recall, go through yesterday in order. Do not move your lips.",
+   "kind": "instruction",
+   "dur": 15.55,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "05475d866f4c446e08b0": {
+   "say": "Before each block the screen gives the rule. 0-back: answer yes to the named letter. 2-back: answer yes if the letter is the same as two letters ago. Answer no to the others. Yes is key J, no is F.",
+   "kind": "instruction",
+   "dur": 13.57,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "05af2d9175b912198c94": {
+   "say": "On cue, imagine squeezing both hands at the same time. Feel the movement from inside, but do not move. During the rest, stop imagining and relax.",
+   "kind": "instruction",
+   "dur": 9.43,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "09609563fc6f894341d6": {
+   "say": "Squeeze your left hand.",
+   "kind": "cue",
+   "dur": 1.31,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "09d1bd89d4a2c412ed16": {
+   "say": "Keep your eyes open and look at the dot. When the voice says relax, let go of everything and do not count. When it says count your breaths, count them silently from one to ten and start again.",
+   "kind": "instruction",
+   "dur": 11.17,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "10fa2f0e122945740386": {
+   "say": "On cue, imagine a vivid object and examine it in your mind. Keep your eyes open and your gaze on one point. When the cue says relax, stop.",
+   "kind": "instruction",
+   "dur": 9.01,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "133b88d39cc84508d230": {
+   "say": "Sit comfortably, relax your forehead and jaw. Keep your eyes open all the time and look at the screen. The voice will tell you what to do: look at the dot, count or relax. To count means to keep subtracting seven in your head from any number around three hundred, without moving your lips.",
+   "kind": "instruction",
+   "dur": 16.9,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "16c72ea127fb6160eb67": {
+   "say": "Sit comfortably, put your hands on your knees and look straight ahead with your eyes open. Then listen to the voice. On command, imagine squeezing the named hand. Feel the movement from the inside, but do not move.",
+   "kind": "instruction",
+   "dur": 12.44,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "1c83d151996f836d65a9": {
+   "say": "Look at the middle arrow and ignore the ones next to it. Press the key for the side it points to: left is F, right is J. Answer quickly: errors are useful here.",
+   "kind": "instruction",
+   "dur": 9.63,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "1fe1b72715feafbbb16e": {
+   "say": "Press the electrode down. Its place: forearm, closer to the elbow.",
+   "kind": "system",
+   "dur": 4.04,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "2258ab28d6571403a9ea": {
+   "say": "Press the electrode down. Its place: top of the head.",
+   "kind": "system",
+   "dur": 3.1,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "22dea84b739a00e2a2aa": {
+   "say": "Smile.",
+   "kind": "cue",
+   "dur": 0.69,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "2308d0b648ff2a00598a": {
+   "say": "Put your arm on the table. Clench your fist at half strength and hold for a whole minute. If it starts to hurt, let go at once.",
+   "kind": "instruction",
+   "dur": 7.25,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "23194638da20266db778": {
+   "say": "On each cue, blink once, calmly and clearly, without squeezing your eyes shut.",
+   "kind": "instruction",
+   "dur": 4.35,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "240a5b93bd0de2f4b070": {
+   "say": "Imagine squeezing your left hand.",
+   "kind": "cue",
+   "dur": 1.9,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "251b011b09bee9afdd4f": {
+   "say": "Clench your fist at half strength and hold.",
+   "kind": "cue",
+   "dur": 2.16,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "27f3b5789b8c33394531": {
+   "say": "A digit in a square: even is key F, odd is J. A digit in a diamond: less than five is F, more than five is J. Look at the dot and blink during the breaks.",
+   "kind": "instruction",
+   "dur": 10.39,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "28805493709713a63a08": {
+   "say": "Before each block the screen names a letter. Answer yes to it with key J. Answer no to the others with key F. Look at the dot and blink during the breaks.",
+   "kind": "instruction",
+   "dur": 9.17,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "2a684571552fb90cb8bf": {
+   "say": "On cue, imagine how a familiar melody sounds, without words or singing. When the cue says relax, stop.",
+   "kind": "instruction",
+   "dur": 6.71,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "2a77abfb6283b06dda8c": {
+   "say": "Walk through your home in your mind.",
+   "kind": "cue",
+   "dur": 1.58,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "2c925c4e51393a2ee155": {
+   "say": "Imagine squeezing both hands.",
+   "kind": "cue",
+   "dur": 1.87,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "2e88dd25d30c0c3268dc": {
+   "say": "Choose in advance a calm pleasant event and a familiar route, for example from home to the shop. Do not pick anything distressing. When the voice tells you, recall that event, walk the route in your mind, or just look at the screen. Keep your eyes open and do not move.",
+   "kind": "instruction",
+   "dur": 15.96,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "2f70d00a37c0b5417d61": {
+   "say": "On cue, really squeeze and release the named hand, or move your feet. During the rest, stop and relax.",
+   "kind": "instruction",
+   "dur": 6.15,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "3128f454ba575bb0c6e5": {
+   "say": "Connection restored. When you are ready, press Continue.",
+   "kind": "system",
+   "dur": 3.19,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "31e460133d8c07d01bac": {
+   "say": "Relax.",
+   "kind": "cue",
+   "dur": 0.79,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "32954d67b2808858d6cf": {
+   "say": "Feel your left hand squeezing.",
+   "kind": "cue",
+   "dur": 1.64,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "32e0ebee68ed9d2f3133": {
+   "say": "Press the space bar for every digit. Only for the digit 3, do not press. Speed and accuracy are equally important. Look at the dot and blink during the breaks.",
+   "kind": "instruction",
+   "dur": 10.2,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "34c69e0563ce8e90c591": {
+   "say": "Press the electrode down. Its place: left chest, to the right of the first electrode.",
+   "kind": "system",
+   "dur": 4.95,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "34deff47f4dd327deab5": {
+   "say": "On command, either count silently upwards from one or keep subtracting seven starting from one thousand. Do not move your lips.",
+   "kind": "instruction",
+   "dur": 8.08,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "3b6c6a69787b6856121b": {
+   "say": "Count silently from one.",
+   "kind": "cue",
+   "dur": 1.52,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "3caa9ffc2d70bef2ca74": {
+   "say": "Breathe with the circle.",
+   "kind": "cue",
+   "dur": 1.36,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "3d07bdb5eabf7ea829f2": {
+   "say": "Clench your fist hard.",
+   "kind": "cue",
+   "dur": 1.31,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "3d6eb9026395c02f42f1": {
+   "say": "Control experiment: the cues are the same, but you do not need to imagine the shape. When you see the cue, just look at the cross and think of something else. A model trained on imagery should perform at chance here.",
+   "kind": "instruction",
+   "dur": 12.28,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "412d059695c580ced0b1": {
+   "say": "Squeeze your hand.",
+   "kind": "cue",
+   "dur": 1.06,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "464d76c2db715342f1ad": {
+   "say": "Sing silently.",
+   "kind": "cue",
+   "dur": 1.11,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "4655d21231155a90da3e": {
+   "say": "The board could not be connected. Check that it is on.",
+   "kind": "system",
+   "dur": 2.71,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "479d02dc9bffd79a32ad": {
+   "say": "Relax your jaw.",
+   "kind": "cue",
+   "dur": 1.08,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "489f2e56a469c083e7a8": {
+   "say": "Walk the route in your mind.",
+   "kind": "cue",
+   "dur": 1.46,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "4c07731653ab2b22c859": {
+   "say": "On cue, imagine moving both feet. Feel the movement from inside, but do not move. During the rest, stop imagining and relax.",
+   "kind": "instruction",
+   "dur": 8.06,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "4fc59d631f8faeefb201": {
+   "say": "Actual viewing: the shape stays on the screen for the whole interval. Look at its center without moving your eyes. This decodes a visible image, not a mental one.",
+   "kind": "instruction",
+   "dur": 9.42,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "51e1508538fd11fc663a": {
+   "say": "Put your arm on the table. The voice will tell you to clench your fist hard or at half strength. Hold steadily, without pain, until you hear the rest signal.",
+   "kind": "instruction",
+   "dur": 9.12,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "5211999a166a31028aaa": {
+   "say": "Raise your eyebrows.",
+   "kind": "cue",
+   "dur": 1.24,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "533611b195f5585a8a9f": {
+   "say": "Look right.",
+   "kind": "cue",
+   "dur": 0.83,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "53d831c316472b83d6ec": {
+   "say": "On cue, multiply in your head, for example seventeen times six. When you finish one, take the next. Do not move your lips. When the cue says relax, stop.",
+   "kind": "instruction",
+   "dur": 9.59,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "56329f4f6f9ab0ff0d63": {
+   "say": "The signal is good. You can start.",
+   "kind": "system",
+   "dur": 1.97,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "566dcec11625975c4c8d": {
+   "say": "Turn on music and listen with your eyes closed.",
+   "kind": "instruction",
+   "dur": 2.62,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "59b4eda4779b55e5b699": {
+   "say": "Press the electrode down. Its place: back of the head, left side.",
+   "kind": "system",
+   "dur": 3.71,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "5a009cccbc6c914d55b1": {
+   "say": "Focus.",
+   "kind": "cue",
+   "dur": 0.8,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "5b9518007c754fed9255": {
+   "say": "Sit still. On cue, open or close your eyes. With your eyes open, look at one point.",
+   "kind": "instruction",
+   "dur": 5.18,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "604a35998e2c8ceb2835": {
+   "say": "Sit comfortably, put your hands on your knees, and look straight ahead, eyes open. Then listen to the voice. On the command, imagine pulling both feet up towards you. Feel the movement from inside, but do not move. When the voice says to relax, imagine nothing.",
+   "kind": "instruction",
+   "dur": 15.46,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "61c4aed6c318cb9a1ef6": {
+   "say": "Keep your head still. On cue, look left, right, up or down, then bring your eyes back to the center at once.",
+   "kind": "instruction",
+   "dur": 6.22,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "661f79d3812c5a9755d2": {
+   "say": "Sit up straight. On command, clench your teeth without pain and hold. On the next command, relax your jaw completely.",
+   "kind": "instruction",
+   "dur": 6.98,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "68be240a233f8140e293": {
+   "say": "Picture your right hand squeezing.",
+   "kind": "cue",
+   "dur": 1.74,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "69b81327c1ee7575fa07": {
+   "say": "Sit calmly and look at the dot.",
+   "kind": "cue",
+   "dur": 1.99,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "6a1e97fe65b7af705fef": {
+   "say": "Squeeze your right hand.",
+   "kind": "cue",
+   "dur": 1.33,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "6b6f5104b4a8f20298a6": {
+   "say": "Sit down, relax your shoulders and arms, breathe calmly and do not talk.",
+   "kind": "instruction",
+   "dur": 4.13,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "6f25ba3c9b796cca2ca4": {
+   "say": "Sit comfortably, close your eyes and follow your normal breathing. If your mind wanders, gently bring your attention back to the breath. The voice or a tone will tell you when to stop.",
+   "kind": "instruction",
+   "dur": 10.57,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "6f74c36f3c6573884bad": {
+   "say": "Place the electrodes as shown on the screen.",
+   "kind": "system",
+   "dur": 2.33,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "7019003a0057a40a4ceb": {
+   "say": "Move your feet.",
+   "kind": "cue",
+   "dur": 0.99,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "7172d825526338dc8e50": {
+   "say": "Press the electrode down. Its place: back of the head, right side.",
+   "kind": "system",
+   "dur": 3.76,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "74cb7a655eeb392e3589": {
+   "say": "On cue, keep adding seven in your head, starting from zero: seven, fourteen and so on. Do not move your lips. When the cue says relax, stop.",
+   "kind": "instruction",
+   "dur": 8.84,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "75dfc188e461beb716f5": {
+   "say": "Keep your eyes open. When the cue says focus, work on a simple problem in your head, for example keep subtracting three from one hundred. When it says relax, stop.",
+   "kind": "instruction",
+   "dur": 9.96,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "76d59c52c0060aba1cab": {
+   "say": "Look at the cross. A shape will appear: memorize it. When it disappears and the cross turns bright, imagine that the shape is still in front of you. Eyes open, gaze on the cross, face relaxed. When the cross dims, rest.",
+   "kind": "instruction",
+   "dur": 13.51,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "76da1291ca93e57edfb5": {
+   "say": "Keep adding seven in your head.",
+   "kind": "cue",
+   "dur": 1.62,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "79a5601e3d9dc520fac6": {
+   "say": "This is the voice of the studio. It will tell you what to do.",
+   "kind": "system",
+   "dur": 3.14,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "79f45c230f0844c442da": {
+   "say": "Use a key to answer what color the word is printed in, not what it means: red is key 1, green is 2, blue is 3. Look at the dot and blink during the breaks.",
+   "kind": "instruction",
+   "dur": 9.6,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "7a5f8dafab9a5fe15f5b": {
+   "say": "Connection lost. The experiment is paused.",
+   "kind": "system",
+   "dur": 2.59,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "7b124ed4d083fedd179c": {
+   "say": "The signal is not ready yet. See the hint on the screen.",
+   "kind": "system",
+   "dur": 3.03,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "7ba915943d9ea7239f72": {
+   "say": "Close your eyes.",
+   "kind": "cue",
+   "dur": 1.02,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "7c606c7a63220881db9d": {
+   "say": "On cue, walk through your home in your mind, from room to room, and notice the details. Do not actually move. When the cue says relax, stop.",
+   "kind": "instruction",
+   "dur": 8.33,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "7c6754d7c774fa287d5b": {
+   "say": "The experiment was stopped. The recording is saved.",
+   "kind": "system",
+   "dur": 2.85,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "7f6b1dd11763db0180f2": {
+   "say": "Keep your eyes open and look at the circle. If the circle is still, breathe as usual. If it changes, breathe in while it grows and out while it shrinks. Breathe gently. If you feel dizzy, breathe as usual.",
+   "kind": "instruction",
+   "dur": 12.5,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "7ff5bbc291752dd8ee5a": {
+   "say": "Clench your fist.",
+   "kind": "cue",
+   "dur": 1.14,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "83a769c8e10ab2c6145c": {
+   "say": "When two question marks appear, choose the left one with key F or the right one with key J. Then you will see how many points you got. Try to score as many as you can.",
+   "kind": "instruction",
+   "dur": 9.7,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "847ab5f745422c27c176": {
+   "say": "Rest.",
+   "kind": "system",
+   "dur": 0.51,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "875e125200a0dace2377": {
+   "say": "Put out the lamp.",
+   "kind": "cue",
+   "dur": 0.96,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "879371cb3c9cd0c1fa7a": {
+   "say": "Count your breaths.",
+   "kind": "cue",
+   "dur": 1.02,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "8910d312c134ccf930d4": {
+   "say": "Quickly press the key for the side the arrow points to: left is F, right is J. If you hear the signal, try not to press. Do not wait for the signal: stopping works about half of the time.",
+   "kind": "instruction",
+   "dur": 11.45,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "89c5ed848b4626d0ce5f": {
+   "say": "Sit comfortably and relax your face. The voice will ask you to open or close your eyes in random order. With your eyes open, look at one point. Do not fall asleep.",
+   "kind": "instruction",
+   "dur": 10.03,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "89e425e28fa548b72417": {
+   "say": "Press the electrode down. Its place: frontal area on the right.",
+   "kind": "system",
+   "dur": 3.72,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "8d6c65d5eebbf40f4d19": {
+   "say": "Count silently.",
+   "kind": "cue",
+   "dur": 1.08,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "9011371d64d240062874": {
+   "say": "Picture your left hand squeezing.",
+   "kind": "cue",
+   "dur": 1.68,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "954a4ffd19b068673b25": {
+   "say": "Keep your head still. On command, look to the edge of the screen, then back to the center.",
+   "kind": "instruction",
+   "dur": 4.73,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "95b8ab66127a422a985e": {
+   "say": "Done. You can open your eyes and relax.",
+   "kind": "system",
+   "dur": 2.13,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "95c5724067ea460410f7": {
+   "say": "Look at the screen.",
+   "kind": "cue",
+   "dur": 1.06,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "95fc368d58003f8c17de": {
+   "say": "Read the text.",
+   "kind": "cue",
+   "dur": 1.05,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "97d536d69393002ee119": {
+   "say": "Clench your jaw.",
+   "kind": "cue",
+   "dur": 1.05,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "9a372ee61493387757ab": {
+   "say": "Read on the screen which task lights the lamp and which one puts it out. When the voice asks you to light the lamp, do the first; when it asks you to put it out, do the second. Keep your eyes open and your face relaxed. At the end the lamp will be hidden: keep doing the same.",
+   "kind": "instruction",
+   "dur": 15.36,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "9b033deb7c12624e58d6": {
+   "say": "On cue, sing a familiar song in your mind, without moving your lips or tongue. When the cue says relax, stop.",
+   "kind": "instruction",
+   "dur": 6.54,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "9dbc34a66cd1aaef9421": {
+   "say": "Press the electrode down. Its place: forehead, center.",
+   "kind": "system",
+   "dur": 3.19,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "a07468c03d2f4037d887": {
+   "say": "Press the electrode down. Its place: frontal area on the left.",
+   "kind": "system",
+   "dur": 3.77,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "a0cacede18e073fa5ce9": {
+   "say": "Press the electrode down. Its place: under the eye.",
+   "kind": "system",
+   "dur": 2.99,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "a123a601f22e3b57f201": {
+   "say": "On cue, imagine squeezing your left or right hand. Feel the movement from inside, but do not move. During the rest, stop imagining and relax.",
+   "kind": "instruction",
+   "dur": 9.02,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "a1d4fc06df8a81990f5b": {
+   "say": "Keep your hand still.",
+   "kind": "cue",
+   "dur": 1.14,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "a2e8bd2b2b5e2f57a02b": {
+   "say": "Squeeze both hands.",
+   "kind": "cue",
+   "dur": 1.3,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "a31d98d3b583824803a0": {
+   "say": "Starting.",
+   "kind": "system",
+   "dur": 0.65,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "a32e0c5ae3d276eb93e0": {
+   "say": "Sit comfortably, put your hands on your knees and look straight ahead with your eyes open. Then listen to the voice. When the voice asks you to imagine squeezing, feel your right hand squeezing a ball, but do not move it. When it asks you to relax, imagine nothing.",
+   "kind": "instruction",
+   "dur": 14.87,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "a42818b1f306e869d584": {
+   "say": "Memorize the digits. After a pause one digit appears: was it among them? Yes is key J, no is F. Look at the dot and blink during the breaks.",
+   "kind": "instruction",
+   "dur": 8.99,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "a6cd6ce8ff8eb3e6e50b": {
+   "say": "Keep subtracting seven from one thousand.",
+   "kind": "cue",
+   "dur": 2.62,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "a7b8239b91061a64d8be": {
+   "say": "Check the equation in your head. True is key J, false is F. The equation stays on the screen for four seconds. Do not move your lips.",
+   "kind": "instruction",
+   "dur": 8.0,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "a7f649c6176f02815bc5": {
+   "say": "On cue, count silently in order, without moving your lips. When the cue says relax, stop.",
+   "kind": "instruction",
+   "dur": 5.31,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "a9fc784bfe82c079f2a4": {
+   "say": "Checking the signal. Sit still.",
+   "kind": "system",
+   "dur": 1.85,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "ac701a90b4391b74ef5f": {
+   "say": "Clench your teeth.",
+   "kind": "cue",
+   "dur": 1.13,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "ae24e12ccccb980c29b1": {
+   "say": "Sit comfortably, put your hands on your knees and look straight ahead with your eyes open. Then listen to the voice. When the voice asks you to squeeze, really squeeze and release your right hand about once a second. When it asks you to relax, keep the hand still. Do not tense your shoulders or face.",
+   "kind": "instruction",
+   "dur": 16.53,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "af75e5c84bc2b3a6b35f": {
+   "say": "On cue, imagine squeezing your left hand, your right hand, both at once, or moving your feet. Feel the movement from inside, but do not move. During the rest, stop imagining and relax.",
+   "kind": "instruction",
+   "dur": 11.35,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "af7708830ca745bbadd1": {
+   "say": "Breathe as usual.",
+   "kind": "cue",
+   "dur": 1.29,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "b03a8fa40b18c89b2c19": {
+   "say": "Sit down, relax your shoulders and arms, breathe as usual. Do not talk or move for six minutes.",
+   "kind": "instruction",
+   "dur": 5.98,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "b0941329341498d9300d": {
+   "say": "If it says look, the circle stays on the screen and you look at it. If it says imagine, the circle disappears and you imagine it on the empty screen.",
+   "kind": "instruction",
+   "dur": 8.63,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "b19aae0a30195422270d": {
+   "say": "Follow your breathing.",
+   "kind": "cue",
+   "dur": 1.21,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "b23c9fdff14274b1087f": {
+   "say": "Listen to the music.",
+   "kind": "cue",
+   "dur": 1.26,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "b35b19f80d3651b5b6f0": {
+   "say": "Sit comfortably and relax your face. The voice will say when to open and close your eyes. With your eyes open, look at one point and try to blink less.",
+   "kind": "instruction",
+   "dur": 8.81,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "b4c1549b5c5c574e3d71": {
+   "say": "Clench your fist at half strength.",
+   "kind": "cue",
+   "dur": 1.77,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "b5315f8ab633dde8aa85": {
+   "say": "On cue, say the named word once in your mind, without moving your lips or tongue. Then relax.",
+   "kind": "instruction",
+   "dur": 5.46,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "b75d25a2ae2d015d9f96": {
+   "say": "Look at the dot.",
+   "kind": "cue",
+   "dur": 1.03,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "b7eb3332c6594f317d80": {
+   "say": "Your right hand rests on the table and your eyes are open. When the voice asks you to get ready, prepare but do not move. When it asks you to squeeze, squeeze your right hand once quickly and relax it at once. When it asks you to keep the hand still, do not move it.",
+   "kind": "instruction",
+   "dur": 14.86,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "b873f28575180bb92eb3": {
+   "say": "On cue, clench your jaw, raise your eyebrows or smile, and hold. During the rest, relax your face completely.",
+   "kind": "instruction",
+   "dur": 6.63,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "b8ce2d3d514929e7c700": {
+   "say": "Repeat the phrase silently.",
+   "kind": "cue",
+   "dur": 1.63,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "b941540783c090d46237": {
+   "say": "Have a text ready on the screen or in a book. On cue, read silently without moving your head or lips. During the rest, look at one point.",
+   "kind": "instruction",
+   "dur": 8.31,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "ba1706310bd0c329f0ea": {
+   "say": "Recall the pleasant event.",
+   "kind": "cue",
+   "dur": 1.61,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "baeac1506111e6b5b452": {
+   "say": "Sit comfortably and relax. Close your eyes and sit still for ten minutes. Try not to fall asleep. The voice will tell you when to stop.",
+   "kind": "instruction",
+   "dur": 7.82,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "bbe5027a2cf29d552acf": {
+   "say": "Recall yesterday.",
+   "kind": "cue",
+   "dur": 1.2,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "bc7fb32b19a9d9bf6f43": {
+   "say": "Press the electrode down. Its place: front of the head, at the hairline.",
+   "kind": "system",
+   "dur": 3.85,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "bcaf54c35ddaa6eeee6c": {
+   "say": "Say the word up in your mind.",
+   "kind": "cue",
+   "dur": 1.54,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "beee17c1987319368154": {
+   "say": "Blink.",
+   "kind": "cue",
+   "dur": 0.67,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "bf4bfd5e41029904442f": {
+   "say": "Look down.",
+   "kind": "cue",
+   "dur": 0.83,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "bf5b303520df6c3407f0": {
+   "say": "Get ready.",
+   "kind": "system",
+   "dur": 0.64,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "c0e788abf882b3af078f": {
+   "say": "Light up the lamp.",
+   "kind": "cue",
+   "dur": 1.1,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "c21f759920549613c5a3": {
+   "say": "Multiply in your head.",
+   "kind": "cue",
+   "dur": 1.4,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "c38b2bccec706e381771": {
+   "say": "Your right hand rests on the table and your eyes are open; look at the screen. When the voice asks you to squeeze, really squeeze and release your right hand at the pace of the drawing. When it asks you to imagine, feel that movement but do not move. When it asks you to look, just look and keep the hand still.",
+   "kind": "instruction",
+   "dur": 16.97,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "c4b7ceaa03da5caa016f": {
+   "say": "Press the electrode down. Its place: back of the head, center.",
+   "kind": "system",
+   "dur": 3.47,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "c4ccf63081918deae7b4": {
+   "say": "Sit comfortably, put your hands on your knees and look straight ahead with your eyes open. Then listen to the voice. Do each task until the next command. Only imagine the hand or foot movement; do not actually move. When counting, keep subtracting seven in your head from a number around three hundred. When relaxing, do nothing.",
+   "kind": "instruction",
+   "dur": 18.9,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "c58fc170e8b12e22d051": {
+   "say": "Relax your hand.",
+   "kind": "cue",
+   "dur": 1.09,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "c64287bcf54627e789c5": {
+   "say": "Say the word no in your mind.",
+   "kind": "cue",
+   "dur": 1.52,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "c7b06cd443771ff18a48": {
+   "say": "Say the word down in your mind.",
+   "kind": "cue",
+   "dur": 1.6,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "c817ed846af61f5e56b3": {
+   "say": "Imagine moving your feet.",
+   "kind": "cue",
+   "dur": 1.57,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "c84b838f9dbc1e0a4fda": {
+   "say": "Open your eyes.",
+   "kind": "cue",
+   "dur": 1.11,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "ca774a1c370fc95e142b": {
+   "say": "Choose a short phrase in advance. On cue, repeat it in your mind, without moving your lips or tongue. When the cue says relax, stop.",
+   "kind": "instruction",
+   "dur": 7.96,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "cb03a11d29fe9329d6ed": {
+   "say": "Pause.",
+   "kind": "system",
+   "dur": 0.57,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "cb14cf2d9787bb6776af": {
+   "say": "Press the electrode down. Its place: at the outer corner of the left eye.",
+   "kind": "system",
+   "dur": 4.21,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "cb3f35ccd2a51966cd7f": {
+   "say": "Press the electrode down. Its place: between the top of the head and the right ear.",
+   "kind": "system",
+   "dur": 4.48,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "cbd2fa088001b5064903": {
+   "say": "The cue shows a triangle. If it says static, hold a still image. If it says rotation, rotate it in your mind. The screen always looks the same while you imagine.",
+   "kind": "instruction",
+   "dur": 10.23,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "cbfd11b9c538a351cf65": {
+   "say": "Imagine squeezing your right hand.",
+   "kind": "cue",
+   "dur": 1.92,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "cd553ba6efaeff14c80e": {
+   "say": "Press the electrode down. Its place: parietal area, midline.",
+   "kind": "system",
+   "dur": 3.79,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "d321b840fd4edbf0d2ec": {
+   "say": "On cue, close your eyes and relax. Sit still and do not fall asleep. The voice or a tone will tell you when to stop.",
+   "kind": "instruction",
+   "dur": 7.31,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "d44439ca7cf59b672cc7": {
+   "say": "Sit calmly.",
+   "kind": "cue",
+   "dur": 0.92,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "d5d47393c98282644973": {
+   "say": "Imagine a melody.",
+   "kind": "cue",
+   "dur": 1.24,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "d7d1a928c0e35718d4cd": {
+   "say": "On cue, imagine a simple shape, for example a cube, and rotate it in your mind. Keep your gaze on one point. When the cue says relax, stop.",
+   "kind": "instruction",
+   "dur": 8.71,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "d939f287ce5ff13dc4aa": {
+   "say": "Look up.",
+   "kind": "cue",
+   "dur": 0.71,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "d97e1725db8e2deca78f": {
+   "say": "Perform the action on cue. This recording shows what artifacts look like on your channels.",
+   "kind": "instruction",
+   "dur": 5.12,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "d98ea97a49ad61bc269b": {
+   "say": "Press the electrode down. Its place: right parietal.",
+   "kind": "system",
+   "dur": 3.21,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "da0f89f84edb6532c946": {
+   "say": "Press the electrode down. Its place: left parietal.",
+   "kind": "system",
+   "dur": 3.21,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "da2085b7c62d7d52e45d": {
+   "say": "Sit comfortably, put your hands on your knees and look straight ahead with your eyes open. Then listen to the voice. When the voice tells you to count, keep subtracting seven in your head from any number around three hundred. Do not move your lips. When the voice tells you to relax, stop counting.",
+   "kind": "instruction",
+   "dur": 16.03,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "dae4df0d7173c988ac02": {
+   "say": "Imagine a vivid object.",
+   "kind": "cue",
+   "dur": 1.7,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "db35f87999c4704aab3c": {
+   "say": "Say the word yes in your mind.",
+   "kind": "cue",
+   "dur": 1.6,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "db52d54b6b322f8779dd": {
+   "say": "The signal is back. You can continue.",
+   "kind": "system",
+   "dur": 2.14,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "dc2e3856f26051718546": {
+   "say": "The screen shows the rule before each block. If a circle appears, press F or J, either one. If an arrow appears, press the key for its side: left is F, right is J. Answer quickly, but not ahead of time.",
+   "kind": "instruction",
+   "dur": 12.98,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "e0327cbca1ea37152e94": {
+   "say": "Put your arm on the table. On command, clench your fist and hold, then relax your hand completely.",
+   "kind": "instruction",
+   "dur": 5.87,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "e14c1e2017cadaa3f11a": {
+   "say": "Sit comfortably and relax your face. On command, close your eyes and sit calmly for two minutes without falling asleep. The voice will tell you when to finish.",
+   "kind": "instruction",
+   "dur": 9.15,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "e27bfd5e9e614a2e89d4": {
+   "say": "Close your eyes and relax.",
+   "kind": "cue",
+   "dur": 1.71,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "e3b0011b78c05b8ff48d": {
+   "say": "If the cue says feel, imagine the sensation of squeezing in the hand itself. If it says picture, imagine watching that hand from the outside. Do not actually move. During the rest, relax.",
+   "kind": "instruction",
+   "dur": 11.63,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "e3df1d3f2fdd773b4c4a": {
+   "say": "Count in your head.",
+   "kind": "cue",
+   "dur": 1.02,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "e5665273f0a38ade172f": {
+   "say": "Press the space bar quickly for a circle. Press nothing for a square. Look at the dot and blink during the breaks.",
+   "kind": "instruction",
+   "dur": 6.08,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "e5d6e2d34da27406e045": {
+   "say": "Press the electrode down. Its place: between the top of the head and the left ear.",
+   "kind": "system",
+   "dur": 4.45,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "e74d6a11810fbd6bf7aa": {
+   "say": "Press the electrode down. Its place: cheek, at the angle of the lower jaw.",
+   "kind": "system",
+   "dur": 4.51,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "ea35c19211eb9dd8e53a": {
+   "say": "Sit comfortably and relax your face. Every minute the voice will tell you to open or close your eyes. Keep your head straight, do not talk and do not fall asleep.",
+   "kind": "instruction",
+   "dur": 9.35,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "eadf0e8ce323e0b0465a": {
+   "say": "Look left.",
+   "kind": "cue",
+   "dur": 0.85,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "ee0c6f3eb5529feca95f": {
+   "say": "The experiment is paused. The signal of all electrodes was lost. Press the common electrodes down.",
+   "kind": "system",
+   "dur": 6.15,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "ef99fab08b230d0abba7": {
+   "say": "The cue shows a circle. Imagine it while the cross is bright. When the cross dims, rest.",
+   "kind": "instruction",
+   "dur": 5.1,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "f1466be10d02cd8accdc": {
+   "say": "Get ready to squeeze.",
+   "kind": "cue",
+   "dur": 1.27,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "f31c4fc6a6101bbeb032": {
+   "say": "Check the power. The board must run on its battery.",
+   "kind": "system",
+   "dur": 2.76,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "f6532b113046921adbbb": {
+   "say": "Keep your head still. On command, look to the top or bottom edge of the screen, then back to the center.",
+   "kind": "instruction",
+   "dur": 5.83,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "f71a41aa88fe3cc4ba24": {
+   "say": "Press the key for the side the arrow points to: left is F, right is J. There will be no breaks; keep your usual pace to the end. Look at the dot and blink as usual.",
+   "kind": "instruction",
+   "dur": 9.64,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "f898a106fff522a54631": {
+   "say": "Feel your right hand squeezing.",
+   "kind": "cue",
+   "dur": 1.69,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "fa8900425988324eefaa": {
+   "say": "Rotate the shape in your mind.",
+   "kind": "cue",
+   "dur": 1.7,
+   "made": "2026-12-28",
+   "by": "kokoro"
+  },
+  "fb56e3d086fc6260ee74": {
+   "say": "Sit comfortably and relax your face. Open and close your eyes when the voice tells you to; the order is random. With your eyes open, look at one point.",
+   "kind": "instruction",
+   "dur": 9.02,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "fb6766578795ff8d37c7": {
+   "say": "Relax, look at the dot, do not move.",
+   "kind": "instruction",
+   "dur": 2.07,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  },
+  "fbe1d92841b84938cc41": {
+   "say": "The experiment is paused. An electrode lost contact.",
+   "kind": "system",
+   "dur": 3.27,
+   "made": "2026-12-27",
+   "by": "kokoro"
+  }
+ }
+}
