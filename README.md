@@ -66,6 +66,8 @@ powershell -ExecutionPolicy Bypass -File scripts\setup.ps1 -Shortcut
 
 Then open **EEG Studio** from the desktop.
 
+**Optional add-ons, not included.** Neural networks (EEGNet, Conformer), CLIP and DINOv2 image analysis and Whisper speech recognition are not part of the installer or the repository, and the main program works without them. In an installation from source, `scripts\setup.ps1 -Ml -Models` downloads them (several gigabytes, under their own terms): see [installation](docs/INSTALL.md).
+
 ### Try it without a board
 
 Choose the demo on the **Home** screen. The program makes a synthetic participant and opens a tour: a report, the recording explorer, playback, a complete experiment on the simulator. Your own participants are hidden meanwhile, and one click deletes the demo.
