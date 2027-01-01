@@ -3,7 +3,7 @@
 <p align="center">A local EEG and brain-computer interface lab for a six-channel board.<br>Guided experiments, checked recordings, reports, and models that must pass an independent test.</p>
 <p align="center"><b>English</b> · <a href="README.ru.md">Русский</a></p>
 
-![Recording explorer with signal, contact quality, spectrogram and band power](docs/img/explorer.png)
+![EEG Studio on simulated data: live signal, recording explorer, report and experiment catalogue](docs/img/demo.gif)
 
 EEG Studio runs on your own computer. It needs no account and no cloud, and it works without a board: a simulator is included.
 
