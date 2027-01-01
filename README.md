@@ -3,6 +3,8 @@
 <p align="center">A local EEG and brain-computer interface lab for a six-channel board.<br>Guided experiments, checked recordings, reports, and models that must pass an independent test.</p>
 <p align="center"><b>English</b> · <a href="README.ru.md">Русский</a></p>
 
+<p align="center"><a href="https://github.com/nagornyydmytro/eeg-studio/releases"><b>Download for Windows 11</b></a> · <a href="https://github.com/nagornyydmytro/eeg-studio/releases/download/v0.1.0/eeg-studio-demo.mp4">Watch the demo</a> · No board needed: a demo mode is included</p>
+
 ![EEG Studio on simulated data: live signal, recording explorer, report and experiment catalogue](docs/img/demo.gif)
 
 EEG Studio runs on your own computer. It needs no account and no cloud, and it works without a board: a simulator is included.
@@ -167,3 +169,7 @@ Many of the longer documents are still in Russian.
 ## Licence
 
 EEG Studio is free software under the [GNU General Public License, version 3](LICENSE) only. It comes without any warranty. Third-party parts keep their own licences: [notices](THIRD_PARTY_NOTICES.md).
+
+## Support the project
+
+If EEG Studio is useful or interesting to you, a GitHub star helps other people find it. Bug reports, criticism of the test procedure and reports from other boards help even more.
